@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Sun, Nov 29, 13:30 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Sun, Nov 29, 13:45 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -36,13 +36,13 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$53.92** (+115.7%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$44.63** (+78.5%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
-| Trades | 16: 14 at target, 0 at the time limit, 2 stopped, 0 liquidated |
-| Open | **LONG TRUMP** 10x, margin $87.74, entry $0.7521, target $0.7672, liquidation $0.7125, now -38.5%, held 5.0h |
+| Trades | 17: 14 at target, 0 at the time limit, 3 stopped, 0 liquidated |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
+| 17 | Nov 29, 08:32 | TRUMP | long | stop-loss before liquidation | 5.09h | -47.8% | $0.77 | -49.1% (-$43.11) | $44.63 |
 | 16 | Nov 25, 14:32 | XPL | long | stop-loss before liquidation | 43.34h | -48.8% | $1.55 | -50.2% (-$88.33) | $87.74 |
 | 15 | Nov 25, 08:32 | PUMP | long | +20% target | 3.67h | -28.1% | $0.88 | +20.0% ($29.34) | $176.07 |
 | 14 | Nov 25, 02:47 | ZEC | short | +20% target | 5.06h | -12.8% | $0.73 | +20.0% ($24.45) | $146.72 |
