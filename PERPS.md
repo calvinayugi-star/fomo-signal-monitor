@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Sun, Nov 29, 22:00 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Sun, Nov 29, 22:15 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -36,13 +36,14 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$49.67** (+98.7%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$53.55** (+114.2%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
-| Trades | 17: 14 at target, 0 at the time limit, 3 stopped, 0 liquidated |
-| Open | **LONG HYPE** 10x, margin $44.63, entry $65.3935, target $66.7433, liquidation $61.9518, now +11.3%, held 3.2h |
+| Trades | 18: 15 at target, 0 at the time limit, 3 stopped, 0 liquidated |
+| Open | **LONG AAVE** 10x, margin $53.55, entry pending, target n/a, liquidation n/a, now n/a, held fill pending |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
+| 18 | Nov 29, 18:47 | HYPE | long | +20% target | 3.44h | -22.2% | $0.27 | +20.0% ($8.93) | $53.55 |
 | 17 | Nov 29, 08:32 | TRUMP | long | stop-loss before liquidation | 5.09h | -47.8% | $0.77 | -49.1% (-$43.11) | $44.63 |
 | 16 | Nov 25, 14:32 | XPL | long | stop-loss before liquidation | 43.34h | -48.8% | $1.55 | -50.2% (-$88.33) | $87.74 |
 | 15 | Nov 25, 08:32 | PUMP | long | +20% target | 3.67h | -28.1% | $0.88 | +20.0% ($29.34) | $176.07 |
