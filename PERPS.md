@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Mon, Nov 30, 17:45 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Mon, Nov 30, 18:00 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -11,11 +11,11 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $110 → **$104.64** (-4.9%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $110 → **$99.66** (-9.4%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5110.00 |
 | Trades | 13: 11 at target, 0 at the time limit, 2 stopped, 0 liquidated |
 | Days the daily goal was met | 11 of 15 |
-| Open | **SHORT ETH** 10x, margin $117.94, entry $1636.25, target $1612.50, liquidation $1764.58, now -11.3%, held 8.7h |
+| Open | **SHORT ETH** 10x, margin $117.94, entry $1636.25, target $1612.50, liquidation $1764.58, now -15.5%, held 9.0h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
@@ -37,10 +37,10 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$58.30** (+133.2%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$61.97** (+147.9%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
 | Trades | 19: 16 at target, 0 at the time limit, 3 stopped, 0 liquidated |
-| Open | **LONG ZEC** 10x, margin $64.27, entry $825.85, target $842.86, liquidation $782.38, now -9.3%, held 0.5h |
+| Open | **LONG ZEC** 10x, margin $64.27, entry $825.85, target $842.86, liquidation $782.38, now -3.6%, held 0.7h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
