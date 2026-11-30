@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Sun, Nov 29, 21:30 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Sun, Nov 29, 21:45 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -36,10 +36,10 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$45.17** (+80.7%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$47.98** (+91.9%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
 | Trades | 17: 14 at target, 0 at the time limit, 3 stopped, 0 liquidated |
-| Open | **LONG HYPE** 10x, margin $44.63, entry $65.3935, target $66.7433, liquidation $61.9518, now +1.2%, held 2.7h |
+| Open | **LONG HYPE** 10x, margin $44.63, entry $65.3935, target $66.7433, liquidation $61.9518, now +7.5%, held 3.0h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
