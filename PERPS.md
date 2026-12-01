@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Tue, Dec 1, 09:00 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Tue, Dec 1, 09:15 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -11,11 +11,11 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $110 → **$68.40** (-37.8%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $110 → **$73.02** (-33.6%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5110.00 |
 | Trades | 13: 11 at target, 0 at the time limit, 2 stopped, 0 liquidated |
 | Days the daily goal was met | 11 of 16 |
-| Open | **SHORT ETH** 10x, margin $117.94, entry $1636.25, target $1612.55, liquidation $1764.58, now -42.0%, held 24.0h |
+| Open | **SHORT ETH** 10x, margin $117.94, entry $1636.25, target $1612.55, liquidation $1764.58, now -38.1%, held 24.2h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
@@ -37,13 +37,14 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$107.09** (+328.4%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$133.26** (+433.0%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
-| Trades | 22: 19 at target, 0 at the time limit, 3 stopped, 0 liquidated |
-| Open | **LONG HYPE** 10x, margin $111.05, entry $69.8125, target $71.2543, liquidation $66.1381, now -3.6%, held 4.2h |
+| Trades | 23: 20 at target, 0 at the time limit, 3 stopped, 0 liquidated |
+| Open | **LONG TRUMP** 10x, margin $133.26, entry pending, target n/a, liquidation n/a, now n/a, held fill pending |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
+| 23 | Dec 1, 04:47 | HYPE | long | +20% target | 4.26h | -9.3% | $0.67 | +20.0% ($22.21) | $133.26 |
 | 22 | Nov 30, 21:32 | ENA | long | +20% target | 1.19h | -6.5% | $0.56 | +20.0% ($18.51) | $111.05 |
 | 21 | Nov 30, 18:47 | PUMP | long | +20% target | 2.48h | -18.8% | $0.47 | +20.0% ($15.42) | $92.54 |
 | 20 | Nov 30, 17:17 | ZEC | long | +20% target | 1.01h | -13.0% | $0.39 | +20.0% ($12.85) | $77.12 |
