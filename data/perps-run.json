@@ -51,10 +51,10 @@
      "reason": null
     },
     "state": {
-     "worstNetPct": -43.21575499884626,
+     "worstNetPct": -44.19404114677643,
      "peakNetPct": 10.636954874406864,
-     "lastPx": 1705.1,
-     "lastAt": 1796096700000,
+     "lastPx": 1705.5,
+     "lastAt": 1796097600000,
      "fundingUsd": -0.030825463640680544,
      "fundedThrough": 1796094000000
     },
@@ -66,12 +66,12 @@
     "liqPx": 1764.582551147059,
     "stopPx": 1751.749223502353,
     "targetPx": 1612.5208966964494,
-    "checkedThrough": 1796096640000,
+    "checkedThrough": 1796097540000,
     "mark": {
-     "at": "2026-12-01T03:45:00.000Z",
-     "px": 1705.1,
-     "netPct": -43,
-     "proceeds": 67.22
+     "at": "2026-12-01T04:00:00.000Z",
+     "px": 1705.5,
+     "netPct": -43.25,
+     "proceeds": 66.94
     }
    },
    "trades": [
