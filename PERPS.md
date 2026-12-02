@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Wed, Dec 2, 15:30 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Wed, Dec 2, 15:45 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -11,11 +11,11 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $110 → **$87.52** (-20.4%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $110 → **$88.53** (-19.5%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5110.00 |
 | Trades | 13: 11 at target, 0 at the time limit, 2 stopped, 0 liquidated |
 | Days the daily goal was met | 11 of 17 |
-| Open | **SHORT ETH** 10x, margin $117.94, entry $1636.25, target $1612.66, liquidation $1764.58, now -25.8%, held 54.5h |
+| Open | **SHORT ETH** 10x, margin $117.94, entry $1636.25, target $1612.66, liquidation $1764.58, now -24.9%, held 54.7h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
@@ -37,10 +37,10 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$216.81** (+767.2%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$211.05** (+744.2%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
 | Trades | 25: 22 at target, 0 at the time limit, 3 stopped, 0 liquidated |
-| Open | **LONG ENA** 10x, margin $191.90, entry $0.1065, target $0.1087, liquidation $0.1009, now +13.0%, held 2.7h |
+| Open | **LONG ENA** 10x, margin $191.90, entry $0.1065, target $0.1087, liquidation $0.1009, now +10.0%, held 3.0h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
