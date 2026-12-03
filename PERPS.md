@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Thu, Dec 3, 00:45 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Thu, Dec 3, 01:00 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -37,13 +37,14 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$99.61** (+298.4%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$116.06** (+364.2%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
-| Trades | 26: 22 at target, 0 at the time limit, 4 stopped, 0 liquidated |
-| Open | **SHORT ZEC** 10x, margin $96.72, entry $749.55, target $734.11, liquidation $785.24, now +3.0%, held 0.2h |
+| Trades | 27: 23 at target, 0 at the time limit, 4 stopped, 0 liquidated |
+| Open | **SHORT PUMP** 10x, margin $116.06, entry pending, target n/a, liquidation n/a, now n/a, held fill pending |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
+| 27 | Dec 3, 00:32 | ZEC | short | +20% target | 0.44h | -4.0% | $0.58 | +20.0% ($19.34) | $116.06 |
 | 26 | Dec 2, 12:47 | ENA | long | stop-loss before liquidation | 11.71h | -48.4% | $1.69 | -49.6% (-$95.18) | $96.72 |
 | 25 | Dec 1, 10:02 | NEAR | long | +20% target | 2.64h | -14.2% | $0.96 | +20.0% ($31.98) | $191.90 |
 | 24 | Dec 1, 09:17 | TRUMP | long | +20% target | 0.54h | -10.9% | $0.80 | +20.0% ($26.65) | $159.91 |
