@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Thu, Dec 3, 04:45 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Thu, Dec 3, 05:00 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -37,13 +37,14 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$139.86** (+459.4%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$167.13** (+568.5%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
-| Trades | 28: 24 at target, 0 at the time limit, 4 stopped, 0 liquidated |
-| Open | **SHORT HYPE** 10x, margin $139.27, entry $60.5786, target $59.3324, liquidation $63.4633, now +0.4%, held 2.2h |
+| Trades | 29: 25 at target, 0 at the time limit, 4 stopped, 0 liquidated |
+| Open | **SHORT FARTCOIN** 10x, margin $167.13, entry pending, target n/a, liquidation n/a, now n/a, held fill pending |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
+| 29 | Dec 3, 02:32 | HYPE | short | +20% target | 2.38h | -21.4% | $0.83 | +20.0% ($27.86) | $167.13 |
 | 28 | Dec 3, 01:02 | PUMP | short | +20% target | 1.44h | -23.9% | $0.69 | +20.0% ($23.21) | $139.27 |
 | 27 | Dec 3, 00:32 | ZEC | short | +20% target | 0.44h | -4.0% | $0.58 | +20.0% ($19.34) | $116.06 |
 | 26 | Dec 2, 12:47 | ENA | long | stop-loss before liquidation | 11.71h | -48.4% | $1.69 | -49.6% (-$95.18) | $96.72 |
