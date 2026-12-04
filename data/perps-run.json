@@ -519,65 +519,8 @@
    "leverage": 10,
    "startedAt": "2026-11-17T02:15:24.597Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "ETH",
-    "side": "long",
-    "decidedAt": "2026-12-04T10:30:33.363Z",
-    "markPxAtDecision": 1580,
-    "marginUsd": 240.6671,
-    "leverage": 10,
-    "mmrPct": 2,
-    "slipPct": 0.0032,
-    "fundingPctPerHour": 0.00125,
-    "targetNetPct": 20,
-    "maxHoldHours": null,
-    "score": 71.8,
-    "entry": {
-     "coin": "ETH",
-     "markPx": 1580,
-     "dayVolumeUsd": 2129413722,
-     "oiUsd": 1260534861,
-     "spreadPct": 0.006,
-     "fundingPctPerHour": 0.0013,
-     "mmrPct": 2,
-     "side": "long",
-     "chg15": 2.27,
-     "chg60": 2.39,
-     "chg4h": 1.83,
-     "surge": 1.91,
-     "typical2hPct": 2.71,
-     "targetMovePct": 2.06,
-     "worstAdverse2hPct": 3.65,
-     "liqDistPct": 8.16,
-     "oiChgPct": 5.14,
-     "score": 71.8,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -70.69720602469503,
-     "peakNetPct": 10.675805818068694,
-     "lastPx": 1472.7,
-     "lastAt": 1796424300000,
-     "fundingUsd": 0.3554194782451569,
-     "fundedThrough": 1796421600000
-    },
-    "fill": {
-     "at": "2026-12-04T10:32:00.000Z",
-     "px": 1579.3505376,
-     "candleT": 1796380320000
-    },
-    "liqPx": 1450.423963102041,
-    "stopPx": 1463.3166205518369,
-    "targetPx": 1612.1233145911083,
-    "checkedThrough": 1796424240000,
-    "mark": {
-     "at": "2026-12-04T22:45:00.000Z",
-     "px": 1472.7,
-     "netPct": -68.58,
-     "proceeds": 75.63
-    }
-   },
+   "cash": 59.1084,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -1353,6 +1296,31 @@
      "targetHit": true,
      "score": 51,
      "newBankroll": 240.6671
+    },
+    {
+     "n": 32,
+     "coin": "ETH",
+     "side": "long",
+     "decidedAt": "2026-12-04T10:30:33.363Z",
+     "fillAt": "2026-12-04T10:32:00.000Z",
+     "exitAt": "2026-12-04T22:45:30.000Z",
+     "holdHours": 12.22,
+     "reason": "stop-loss before liquidation",
+     "entryPx": 1579.3505376,
+     "exitPx": 1461.8064777994273,
+     "liqPx": 1450.423963102041,
+     "stopPx": 1463.3166205518369,
+     "marginUsd": 240.6671,
+     "notionalUsd": 2406.67,
+     "feesUsd": 2.0854,
+     "fundingUsd": 0.3554,
+     "netUsd": -181.5587,
+     "netPct": -75.44,
+     "peakNetPct": 10.68,
+     "worstNetPct": -74.48,
+     "targetHit": false,
+     "score": 71.8,
+     "newBankroll": 59.1084
     }
    ]
   }
