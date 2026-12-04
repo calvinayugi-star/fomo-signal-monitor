@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Thu, Dec 3, 23:45 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Fri, Dec 4, 00:00 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -14,7 +14,7 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 | Start → now | $110 → **$134.37** (+22.2%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5110.00 |
 | Trades | 14: 12 at target, 0 at the time limit, 2 stopped, 0 liquidated |
-| Days the daily goal was met | 12 of 18 |
+| Days the daily goal was met | 12 of 19 |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
@@ -37,10 +37,10 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$199.84** (+699.4%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$208.11** (+732.4%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
 | Trades | 30: 26 at target, 0 at the time limit, 4 stopped, 0 liquidated |
-| Open | **SHORT BTC** 10x, margin $200.56, entry $51886.48, target $50821.93, liquidation $56370.50, now -0.4%, held 10.2h |
+| Open | **SHORT BTC** 10x, margin $200.56, entry $51886.48, target $50821.93, liquidation $56370.50, now +3.8%, held 10.5h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
