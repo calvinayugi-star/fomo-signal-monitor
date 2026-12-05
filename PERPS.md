@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Fri, Dec 4, 20:30 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Fri, Dec 4, 20:45 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -38,13 +38,13 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$66.83** (+167.3%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$70.93** (+183.7%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
-| Trades | 32: 27 at target, 0 at the time limit, 5 stopped, 0 liquidated |
-| Open | **SHORT SOL** 10x, margin $59.11, entry $56.5483, target $55.3768, liquidation $60.6860, now +13.1%, held 2.2h |
+| Trades | 33: 28 at target, 0 at the time limit, 5 stopped, 0 liquidated |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
+| 33 | Dec 4, 18:17 | SOL | short | +20% target | 2.41h | -30.9% | $0.35 | +20.0% ($11.82) | $70.93 |
 | 32 | Dec 4, 05:32 | ETH | long | stop-loss before liquidation | 12.22h | -74.5% | $2.09 | -75.4% (-$181.56) | $59.11 |
 | 31 | Dec 3, 13:32 | BTC | short | +20% target | 13.31h | -53.9% | $1.20 | +20.0% ($40.11) | $240.67 |
 | 30 | Dec 3, 05:02 | FARTCOIN | short | +20% target | 2.11h | -15.4% | $1.00 | +20.0% ($33.43) | $200.56 |
