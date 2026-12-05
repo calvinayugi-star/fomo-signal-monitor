@@ -15,43 +15,8 @@
    "leverage": 10,
    "startedAt": "2026-11-17T02:15:24.597Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "ETH",
-    "side": "short",
-    "decidedAt": "2026-12-05T12:00:23.850Z",
-    "markPxAtDecision": 1376.8,
-    "marginUsd": 153.091,
-    "leverage": 10,
-    "mmrPct": 2,
-    "slipPct": 0.0036,
-    "fundingPctPerHour": 0.00048209,
-    "targetNetPct": 13.93,
-    "maxHoldHours": null,
-    "score": 60.1,
-    "entry": {
-     "coin": "ETH",
-     "markPx": 1376.8,
-     "dayVolumeUsd": 2909908900,
-     "oiUsd": 1020766799,
-     "spreadPct": 0.007,
-     "fundingPctPerHour": 0.0005,
-     "mmrPct": 2,
-     "side": "short",
-     "chg15": -1.46,
-     "chg60": -1.49,
-     "chg4h": -2.21,
-     "surge": 1.68,
-     "typical2hPct": 2.71,
-     "targetMovePct": 1.45,
-     "worstAdverse2hPct": 5.87,
-     "liqDistPct": 7.84,
-     "oiChgPct": -0.52,
-     "score": 60.1,
-     "reason": null
-    },
-    "state": {}
-   },
+   "cash": 174.4166,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -427,11 +392,37 @@
      "targetHit": true,
      "score": 79.3,
      "newBankroll": 153.091
+    },
+    {
+     "n": 16,
+     "coin": "ETH",
+     "side": "short",
+     "decidedAt": "2026-12-05T12:00:23.850Z",
+     "fillAt": "2026-12-05T12:02:00.000Z",
+     "exitAt": "2026-12-05T12:13:30.000Z",
+     "holdHours": 0.19,
+     "reason": "+13.93% target",
+     "entryPx": 1374.3505216,
+     "exitPx": 1354.3842034688714,
+     "liqPx": 1482.1427193725494,
+     "stopPx": 1471.3634995952946,
+     "marginUsd": 153.091,
+     "notionalUsd": 1530.91,
+     "feesUsd": 0.9152,
+     "fundingUsd": 0,
+     "netUsd": 21.3256,
+     "netPct": 13.93,
+     "peakNetPct": 11.37,
+     "worstNetPct": -2.03,
+     "targetHit": true,
+     "score": 60.1,
+     "newBankroll": 174.4166
     }
    ],
    "day": {
     "date": "2026-12-05",
-    "startBankroll": 153.09
+    "startBankroll": 153.09,
+    "goalMetAt": "2026-12-05T12:15:17.943Z"
    },
    "days": [
     {
