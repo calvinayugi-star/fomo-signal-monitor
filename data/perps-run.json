@@ -51,10 +51,10 @@
      "reason": null
     },
     "state": {
-     "worstNetPct": -5.046795414719267,
+     "worstNetPct": -16.011419944397538,
      "peakNetPct": 10.097285994506803,
-     "lastPx": 0.77394,
-     "lastAt": 1796563800000,
+     "lastPx": 0.7662,
+     "lastAt": 1796564700000,
      "fundingUsd": 0.007166592714857508,
      "fundedThrough": 1796562000000
     },
@@ -66,12 +66,12 @@
     "liqPx": 0.7152659952646155,
     "stopPx": 0.721226545225154,
     "targetPx": 0.7861352511185135,
-    "checkedThrough": 1796563740000,
+    "checkedThrough": 1796564640000,
     "mark": {
-     "at": "2026-12-06T13:30:00.000Z",
-     "px": 0.77394,
-     "netPct": -2.24,
-     "proceeds": 170.52
+     "at": "2026-12-06T13:45:00.000Z",
+     "px": 0.7662,
+     "netPct": -12.22,
+     "proceeds": 153.1
     }
    },
    "trades": [
@@ -612,8 +612,43 @@
    "leverage": 10,
    "startedAt": "2026-11-17T02:15:24.597Z",
    "status": "active",
-   "cash": 70.9301,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "BTC",
+    "side": "short",
+    "decidedAt": "2026-12-06T13:45:20.144Z",
+    "markPxAtDecision": 45943,
+    "marginUsd": 70.9301,
+    "leverage": 10,
+    "mmrPct": 1.25,
+    "slipPct": 0.0033,
+    "fundingPctPerHour": 0.00125,
+    "targetNetPct": 20,
+    "maxHoldHours": null,
+    "score": 59.3,
+    "entry": {
+     "coin": "BTC",
+     "markPx": 45943,
+     "dayVolumeUsd": 5002514976,
+     "oiUsd": 2345204354,
+     "spreadPct": 0.007,
+     "fundingPctPerHour": 0.0013,
+     "mmrPct": 1.25,
+     "side": "short",
+     "chg15": -1.33,
+     "chg60": -2.66,
+     "chg4h": 3.77,
+     "surge": 1.76,
+     "typical2hPct": 2.66,
+     "targetMovePct": 2.06,
+     "worstAdverse2hPct": 6.9,
+     "liqDistPct": 8.64,
+     "oiChgPct": -2.48,
+     "score": 59.3,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
