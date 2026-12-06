@@ -420,9 +420,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-05",
-    "startBankroll": 153.09,
-    "goalMetAt": "2026-12-05T12:15:17.943Z"
+    "date": "2026-12-06",
+    "startBankroll": 174.42
    },
    "days": [
     {
@@ -532,6 +531,12 @@
      "startBankroll": 134.37,
      "goalMetAt": "2026-12-04T10:00:27.445Z",
      "endBankroll": 153.09
+    },
+    {
+     "date": "2026-12-05",
+     "startBankroll": 153.09,
+     "goalMetAt": "2026-12-05T12:15:17.943Z",
+     "endBankroll": 174.42
     }
    ]
   },
