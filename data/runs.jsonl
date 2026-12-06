@@ -4384,3 +4384,4 @@
 {"t":"2026-12-06T17:45:18.137Z","errors":[],"closed":[],"closedShadows":0,"perps":{"conservative":{"decision":"HOLD","bankroll":173.05},"aggressive":{"decision":"HOLD","bankroll":63.19}}}
 {"t":"2026-12-06T18:00:27.959Z","errors":[],"closed":[],"closedShadows":0,"perps":{"conservative":{"decision":"HOLD","bankroll":166.19},"aggressive":{"decision":"HOLD","bankroll":64.05}}}
 {"t":"2026-12-06T18:15:19.343Z","errors":[],"closed":[],"closedShadows":0,"perps":{"conservative":{"decision":"HOLD","bankroll":167.56},"aggressive":{"decision":"HOLD","bankroll":65.43}}}
+{"t":"2026-12-06T18:30:28.738Z","errors":[],"closed":[],"closedShadows":0,"perps":{"conservative":{"decision":"HOLD","bankroll":162.99},"aggressive":{"decision":"HOLD","bankroll":71.25}}}
