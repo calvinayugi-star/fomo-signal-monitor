@@ -84,7 +84,7 @@ two runs on **Hyperliquid perpetual futures**, paper-traded on Hyperliquid's fre
 - **Aggressive Perps:** $25 seed, +20% net per trade (a 2.06% price move), searching again right after each sale.
 - **AI Conservative Perps / AI Aggressive Perps** (since 2026-12-07, user request): the same two runs, seeds and rules, trading AI
   companies' stock perps instead of crypto: the markets listed in `perps.universes.ai` on xyz, a builder venue on Hyperliquid
-  (`xyz:NVDA` etc.; a variant's `universe` picks the list). The stocks trade 24/7 there, but most volume comes in US market hours.
+  (`xyz:NVDA` etc., including ANT = Anthropic; a variant's `universe` picks the list). The stocks trade 24/7 there, but most volume comes in US market hours.
   16-day backtest before the start (Nov 21–Dec 7): AI Conservative $110 → $30.58 (14 trades, 10 at target, 4 stopped),
   AI Aggressive $25 → $10.50 (18 trades, 13 at target, 5 stopped); the crypto runs over the same days: $110 → $152.89, $25 → $66.70.
 - **Started 2026-11-17** in paper mode with the strict entry rules (a lax version took both runs under $1 in the backtest). 16-day backtest

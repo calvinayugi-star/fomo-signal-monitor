@@ -22,12 +22,12 @@
       { "id": "ai-conservative", "name": "AI Conservative Perps", "universe": "ai", "targetNetPct": 13.93, "per": "day", "dayStop": "firstTarget", "seedUsd": 110, "entry": { "requireTrend4hAgreement": true } },
       { "id": "ai-aggressive", "name": "AI Aggressive Perps", "universe": "ai", "targetNetPct": 20, "per": "trade", "seedUsd": 25 }
     ],
-    "_universes": "Since 2026-12-07 (user request: test both runs on AI names instead of crypto, same seeds and rules): a variant with `universe` screens only these markets. ai = AI companies' stock perps on xyz, a builder venue on Hyperliquid (named xyz:NVDA etc.), 24/7 trading while the stock market's hours set most of the volume. Chips, memory, AI cloud, AI labs and the big AI platforms; the usual universe checks (volume, open interest, spread, 10x) still apply, so thin names are skipped. Left out: leveraged ETFs (SOXL, SOXS) and tickers whose company couldn't be confirmed (ANT, SKHY, DRAM).",
+    "_universes": "Since 2026-12-07 (user request: test both runs on AI names instead of crypto, same seeds and rules): a variant with `universe` screens only these markets. ai = AI companies' stock perps on xyz, a builder venue on Hyperliquid (named xyz:NVDA etc.), 24/7 trading while the stock market's hours set most of the volume. Chips, memory, AI cloud, AI labs and the big AI platforms; the usual universe checks (volume, open interest, spread, 10x) still apply, so thin names are skipped. Added the same day at the user's request: ANT (Anthropic, per the user), SKHY, DRAM, and the 3x semiconductor ETFs SOXL (long) and SOXS (short).",
     "universes": {
       "ai": {
         "dex": "xyz",
         "label": "AI stock",
-        "coins": ["NVDA", "AMD", "AVGO", "TSM", "ARM", "MRVL", "INTC", "QCOM", "ASML", "AMAT", "LRCX", "SMCI", "DELL", "MU", "SKHX", "SMSN", "SNDK", "WDC", "KIOXIA", "CXMT", "LITE", "AAOI", "CRWV", "NBIS", "IREN", "MSFT", "GOOGL", "META", "AMZN", "ORCL", "PLTR", "NOW", "SNOW", "MINIMAX", "ZHIPU", "CAMBRICON"]
+        "coins": ["NVDA", "AMD", "AVGO", "TSM", "ARM", "MRVL", "INTC", "QCOM", "ASML", "AMAT", "LRCX", "SMCI", "DELL", "MU", "SKHX", "SMSN", "SNDK", "WDC", "KIOXIA", "CXMT", "LITE", "AAOI", "CRWV", "NBIS", "IREN", "MSFT", "GOOGL", "META", "AMZN", "ORCL", "PLTR", "NOW", "SNOW", "MINIMAX", "ZHIPU", "CAMBRICON", "ANT", "SKHY", "DRAM", "SOXL", "SOXS"]
       }
     },
     "restart": [],
