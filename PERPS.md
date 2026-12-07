@@ -1,10 +1,10 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Mon, Dec 7, 13:30 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Mon, Dec 7, 13:45 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
-**Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
+**Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid crypto perp (the AI runs, since 2026-12-07: AI stock perps instead, same seeds and rules); open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
-**Conservative Perps:** $110 seed, +13.93% net per day (no new trades after its first target sale of the day until midnight ET), no time limit, trades only in the direction of the last 4h, needs a 1.45% price move. **Aggressive Perps:** $25 seed, +20% net per trade (searching again right after each sale), no time limit, needs a 2.06% price move.
+**Conservative Perps:** $110 seed, +13.93% net per day (no new trades after its first target sale of the day until midnight ET), no time limit, trades only in the direction of the last 4h, needs a 1.45% price move. **Aggressive Perps:** $25 seed, +20% net per trade (searching again right after each sale), no time limit, needs a 2.06% price move. **AI Conservative Perps:** AI stocks only, $110 seed, +13.93% net per day (no new trades after its first target sale of the day until midnight ET), no time limit, trades only in the direction of the last 4h, needs a 1.45% price move. **AI Aggressive Perps:** AI stocks only, $25 seed, +20% net per trade (searching again right after each sale), no time limit, needs a 2.06% price move.
 At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed. The runs never hold the same coin; no coin twice within 24h.
 
 ## Conservative Perps: perps-conservative-2026-11-16 (ACTIVE)
@@ -40,10 +40,10 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$38.40** (+53.6%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$42.31** (+69.2%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
 | Trades | 33: 28 at target, 0 at the time limit, 5 stopped, 0 liquidated |
-| Open | **SHORT BTC** 10x, margin $70.93, entry $46034.48, target $45103.34, liquidation $50012.77, now -45.9%, held 28.7h |
+| Open | **SHORT BTC** 10x, margin $70.93, entry $46034.48, target $45103.34, liquidation $50012.77, now -40.4%, held 29.0h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
@@ -81,9 +81,34 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 | 2 | Nov 19, 20:47 | PUMP | short | +20% target | 0.57h | -4.6% | $0.08 | +20.0% ($2.74) | $16.46 |
 | 1 | Nov 18, 10:47 | ENA | short | stop-loss before liquidation | 12.29h | -43.6% | $0.23 | -45.1% (-$11.29) | $13.71 |
 
+## AI Conservative Perps: perps-ai-conservative-2026-12-07 (ACTIVE)
+
+| | |
+|---|---|
+| Start → now | $110 → **$110.00** (+0.0%) since Mon, Dec 7, 13:45 EST |
+| Cycle | 1, $0.00 cashed out in earlier cycles; goal $5110.00 |
+| Trades | 0: 0 at target, 0 at the time limit, 0 stopped, 0 liquidated |
+| Days the daily goal was met | 0 of 1 |
+
+| # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
+|---|---|---|---|---|---|---|---|---|---|
+| – | – | – | – | – | – | – | – | – | – |
+
+## AI Aggressive Perps: perps-ai-aggressive-2026-12-07 (ACTIVE)
+
+| | |
+|---|---|
+| Start → now | $25 → **$25.00** (+0.0%) since Mon, Dec 7, 13:45 EST |
+| Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
+| Trades | 0: 0 at target, 0 at the time limit, 0 stopped, 0 liquidated |
+
+| # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
+|---|---|---|---|---|---|---|---|---|---|
+| – | – | – | – | – | – | – | – | – | – |
+
 ## Rules in effect
 
-- **Universe:** perps allowing 10x, 24h volume ≥ $5M, open interest ≥ $2M, spread ≤ 0.1%.
+- **Universe:** perps allowing 10x, 24h volume ≥ $5M, open interest ≥ $2M, spread ≤ 0.1%. The AI runs screen only these AI stock perps on Hyperliquid's xyz venue (the same checks apply): NVDA, AMD, AVGO, TSM, ARM, MRVL, INTC, QCOM, ASML, AMAT, LRCX, SMCI, DELL, MU, SKHX, SMSN, SNDK, WDC, KIOXIA, CXMT, LITE, AAOI, CRWV, NBIS, IREN, MSFT, GOOGL, META, AMZN, ORCL, PLTR, NOW, SNOW, MINIMAX, ZHIPU, CAMBRICON, ANT, SKHY, DRAM, SOXL, SOXS.
 - **Entry:** last 15 min volume ≥ 1.5× the day's average 15 min; price moved 0.3–2.5% in 15 min (long if up, short if down), with the last hour the same way; this side pays at most 0.01%/h funding; a typical 2h range ≥ 1× the needed move; the worst 2h swing against this side in the last day < 80% of the distance to liquidation; score ≥ 50.
 - **Score:** volume surge 30, 15-min move 20, 1h trend 15, open interest rising 15, room to reach the target 10, funding 10.
 - **Costs:** taker 0.045% on the entry and time-limit exits (plus half the spread), maker 0.015% on the take-profit, hourly funding at the rate seen at entry.
