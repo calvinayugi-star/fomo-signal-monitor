@@ -87,6 +87,9 @@ two runs on **Hyperliquid perpetual futures**, paper-traded on Hyperliquid's fre
   (`xyz:NVDA` etc., including ANT = Anthropic; a variant's `universe` picks the list). The stocks trade 24/7 there, but most volume comes in US market hours.
   16-day backtest before the start (Nov 21–Dec 7): AI Conservative $110 → $30.58 (14 trades, 10 at target, 4 stopped),
   AI Aggressive $25 → $10.50 (18 trades, 13 at target, 5 stopped); the crypto runs over the same days: $110 → $152.89, $25 → $66.70.
+- **Frontier Conservative Perps / Frontier Aggressive Perps** (since 2026-12-07, user request): the same pair on `perps.universes.frontier`,
+  other sectors on xyz that move enough for the targets: crypto stocks (MSTR, COIN, HOOD, CRCL), energy (CL, BRENTOIL, NATGAS), silver,
+  Korea (EWY, KORU), SPCX, UNITREE, BE, TSLA. 16-day backtest before the start: $110 → $6.40 (9 of 15 at target), $25 → $12.56 (7 of 10).
 - **Started 2026-11-17** in paper mode with the strict entry rules (a lax version took both runs under $1 in the backtest). 16-day backtest
   of these exact settings: Conservative $110 → $152.84 (33 trades, 45% at target), Aggressive $25 → $15.92 (39 trades, 46% at target).
 - **Goal:** at $5,000 + the seed a run cashes out $5,000+ and starts a new cycle from the seed. A run that falls under $1 is BUSTED and waits for the user.

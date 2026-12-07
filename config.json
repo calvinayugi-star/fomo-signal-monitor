@@ -20,7 +20,9 @@
       { "id": "conservative", "name": "Conservative Perps", "targetNetPct": 13.93, "per": "day", "dayStop": "firstTarget", "seedUsd": 110, "entry": { "requireTrend4hAgreement": true } },
       { "id": "aggressive", "name": "Aggressive Perps", "targetNetPct": 20, "per": "trade", "seedUsd": 25 },
       { "id": "ai-conservative", "name": "AI Conservative Perps", "universe": "ai", "targetNetPct": 13.93, "per": "day", "dayStop": "firstTarget", "seedUsd": 110, "entry": { "requireTrend4hAgreement": true } },
-      { "id": "ai-aggressive", "name": "AI Aggressive Perps", "universe": "ai", "targetNetPct": 20, "per": "trade", "seedUsd": 25 }
+      { "id": "ai-aggressive", "name": "AI Aggressive Perps", "universe": "ai", "targetNetPct": 20, "per": "trade", "seedUsd": 25 },
+      { "id": "frontier-conservative", "name": "Frontier Conservative Perps", "universe": "frontier", "targetNetPct": 13.93, "per": "day", "dayStop": "firstTarget", "seedUsd": 110, "entry": { "requireTrend4hAgreement": true } },
+      { "id": "frontier-aggressive", "name": "Frontier Aggressive Perps", "universe": "frontier", "targetNetPct": 20, "per": "trade", "seedUsd": 25 }
     ],
     "_universes": "Since 2026-12-07 (user request: test both runs on AI names instead of crypto, same seeds and rules): a variant with `universe` screens only these markets. ai = AI companies' stock perps on xyz, a builder venue on Hyperliquid (named xyz:NVDA etc.), 24/7 trading while the stock market's hours set most of the volume. Chips, memory, AI cloud, AI labs and the big AI platforms; the usual universe checks (volume, open interest, spread, 10x) still apply, so thin names are skipped. Added the same day at the user's request: ANT (Anthropic, per the user), SKHY, DRAM, and the 3x semiconductor ETFs SOXL (long) and SOXS (short).",
     "universes": {
@@ -28,6 +30,12 @@
         "dex": "xyz",
         "label": "AI stock",
         "coins": ["NVDA", "AMD", "AVGO", "TSM", "ARM", "MRVL", "INTC", "QCOM", "ASML", "AMAT", "LRCX", "SMCI", "DELL", "MU", "SKHX", "SMSN", "SNDK", "WDC", "KIOXIA", "CXMT", "LITE", "AAOI", "CRWV", "NBIS", "IREN", "MSFT", "GOOGL", "META", "AMZN", "ORCL", "PLTR", "NOW", "SNOW", "MINIMAX", "ZHIPU", "CAMBRICON", "ANT", "SKHY", "DRAM", "SOXL", "SOXS"]
+      },
+      "_frontier": "Since 2026-12-07 (user request, after a 30-day scan of all 577 Hyperliquid markets): sectors outside crypto and AI that pass the universe checks and move enough for 1.45-2.06% targets. Crypto stocks (MSTR, COIN, HOOD, CRCL), energy (WTI oil CL, BRENTOIL, NATGAS), silver, Korea (EWY, KORU 3x), SPCX (probably SpaceX, unconfirmed), UNITREE (robotics), BE (Bloom Energy, AI power), TSLA. Left out as too quiet for the targets: indices, currencies, gold, AAPL.",
+      "frontier": {
+        "dex": "xyz",
+        "label": "frontier market",
+        "coins": ["MSTR", "COIN", "HOOD", "CRCL", "CL", "BRENTOIL", "NATGAS", "SILVER", "EWY", "KORU", "SPCX", "UNITREE", "BE", "TSLA"]
       }
     },
     "restart": [],
