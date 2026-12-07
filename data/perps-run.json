@@ -624,8 +624,8 @@
     "state": {
      "worstNetPct": -59.2697819925051,
      "peakNetPct": 9.698976457625545,
-     "lastPx": 47865,
-     "lastAt": 1796669100000,
+     "lastPx": 47435,
+     "lastAt": 1796670000000,
      "fundingUsd": -0.26239117214831936,
      "fundedThrough": 1796666400000
     },
@@ -637,12 +637,12 @@
     "liqPx": 50012.769277234576,
     "stopPx": 49614.94043071112,
     "targetPx": 45103.33967844283,
-    "checkedThrough": 1796669040000,
+    "checkedThrough": 1796669940000,
     "mark": {
-     "at": "2026-12-07T18:45:00.000Z",
-     "px": 47865,
-     "netPct": -40.35,
-     "proceeds": 42.31
+     "at": "2026-12-07T19:00:00.000Z",
+     "px": 47435,
+     "netPct": -31,
+     "proceeds": 48.94
     }
    },
    "trades": [
@@ -1510,6 +1510,48 @@
    "targetNetPct": 20,
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
+   "status": "active",
+   "cash": 25,
+   "position": null,
+   "trades": []
+  },
+  {
+   "id": "perps-frontier-conservative-2026-12-07",
+   "venue": "hyperliquid",
+   "variant": "frontier-conservative",
+   "name": "Frontier Conservative Perps",
+   "per": "day",
+   "mode": "paper",
+   "seedUsd": 110,
+   "goalUsd": 5000,
+   "cycle": 1,
+   "cashedOutBeforeUsd": 0,
+   "targetNetPct": 13.93,
+   "leverage": 10,
+   "startedAt": "2026-12-07T19:00:27.768Z",
+   "status": "active",
+   "cash": 110,
+   "position": null,
+   "trades": [],
+   "day": {
+    "date": "2026-12-07",
+    "startBankroll": 110
+   }
+  },
+  {
+   "id": "perps-frontier-aggressive-2026-12-07",
+   "venue": "hyperliquid",
+   "variant": "frontier-aggressive",
+   "name": "Frontier Aggressive Perps",
+   "per": "trade",
+   "mode": "paper",
+   "seedUsd": 25,
+   "goalUsd": 5000,
+   "cycle": 1,
+   "cashedOutBeforeUsd": 0,
+   "targetNetPct": 20,
+   "leverage": 10,
+   "startedAt": "2026-12-07T19:00:27.768Z",
    "status": "active",
    "cash": 25,
    "position": null,
