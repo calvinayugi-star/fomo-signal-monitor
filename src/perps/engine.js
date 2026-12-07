@@ -3,6 +3,8 @@
 // (since 2026-11-17, user request) a stop-loss just before liquidation (config perps.stopLoss).
 //   Conservative: $110 seed, +13.93% net once per day (then no new trades until midnight ET).
 //   Aggressive:   $25 seed, +20% net per trade, searching again right after each sale.
+// Since 2026-12-07 (user request) two more runs with the same seeds and rules trade AI stocks instead of crypto: the stock
+// perps on Hyperliquid's builder venue xyz (config variants[].universe); without a universe a run screens the crypto perps.
 // Each loops: when the bankroll reaches goalUsd + seed it is cashed out (all but the seed) and a new cycle starts from the seed.
 // The runs never hold the same coin at once and don't re-trade a coin within cooldownHours. Every 15 min:
 //   settle each open position on 1-minute candles -> screen every perp -> open / hold / nothing.
@@ -11,7 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { sendTelegram } from '../telegram.js';
 import { makeTime } from '../time.js';
-import { markets, candles } from './hl.js';
+import { markets, candles, inUniverse, dexesOf } from './hl.js';
 import { openPerp, targetPx, replayPerp } from './sim.js';
 import { marketFailure, evaluate } from './signal.js';
 import { perpsMarkdown, dailyLine, buyMessage, closeMessage, PAPER, tag, usd } from './report.js';
@@ -30,7 +32,9 @@ export const goalBankroll = (run) => run.goalUsd + run.seedUsd;
 export const holdOf = (k, v) => v?.maxHoldHours ?? k.maxHoldHours;
 // Entry rules of a variant: perps.entry plus the variant's own `entry` (since 2026-11-17 Conservative adds the 4h trend filter).
 export const entryOf = (k, v) => ({ ...k.entry, ...(v?.entry ?? {}) });
-export const bankrollOf = (run) => run.cash + (run.position ? run.position.mark?.proceeds ?? run.position.marginUsd : 0);
+// Markets a variant screens: its `universe` names an entry of perps.universes (since 2026-12-07: "ai"); none = crypto perps.
+export const universeOf = (k, v) => (v?.universe ? k.universes?.[v.universe] ?? { dex: v.universe, coins: [] } : null);
+export const bankrollOf =(run) => run.cash + (run.position ? run.position.mark?.proceeds ?? run.position.marginUsd : 0);
 
 function newRun(now, k, time, v, prev) {
   const cycle = prev ? (prev.cycle ?? 1) + 1 : 1;
@@ -166,17 +170,20 @@ export async function runPerps({ cfg, dryRun, dataDir, cacheDir, reportPath, log
     if (!run && (!last || prev)) {
       run = newRun(now, k, time, v, prev);
       ledger.runs.push(run);
-      await send(`${PAPER}\n🔁 <b>${tag(run)}${prev ? ` cycle ${run.cycle}` : ''} STARTED</b> with $${run.seedUsd} on Hyperliquid perps: ${k.leverage}x, longs and shorts, sell at +${v.targetNetPct}% net${holdOf(k, v) ? ` or after ${holdOf(k, v)}h` : ' (no time limit)'}, ${k.stopLoss ? `stop-loss at ${k.stopLoss.beforeLiquidationFraction * 100}% of the way to liquidation` : 'no stop-loss'}${run.per === 'day' ? (v.dayStop === 'firstTarget' ? '; after its first target sale of the day, no new trades until midnight ET' : `; once the day is up +${v.targetNetPct}%, no new trades until midnight ET`) : ''}; at ${usd(goalBankroll(run))} it cashes out ${usd(run.goalUsd)}+ and starts again from $${run.seedUsd}.`);
+      await send(`${PAPER}\n🔁 <b>${tag(run)}${prev ? ` cycle ${run.cycle}` : ''} STARTED</b> with $${run.seedUsd} on ${universeOf(k, v) ? `${universeOf(k, v).label} perps (Hyperliquid's ${universeOf(k, v).dex} venue)` : 'Hyperliquid perps'}: ${k.leverage}x, longs and shorts, sell at +${v.targetNetPct}% net${holdOf(k, v) ? ` or after ${holdOf(k, v)}h` : ' (no time limit)'}, ${k.stopLoss ? `stop-loss at ${k.stopLoss.beforeLiquidationFraction * 100}% of the way to liquidation` : 'no stop-loss'}${run.per === 'day' ? (v.dayStop === 'firstTarget' ? '; after its first target sale of the day, no new trades until midnight ET' : `; once the day is up +${v.targetNetPct}%, no new trades until midnight ET`) : ''}; at ${usd(goalBankroll(run))} it cashes out ${usd(run.goalUsd)}+ and starts again from $${run.seedUsd}.`);
     }
     if (run?.status === 'active') runs.push(run);
   }
 
-  // 3. Market data once per run, shared by both runs; 5-min candles fetched only for coins that pass the cheap checks.
-  let mkts = [];
-  try {
-    mkts = await markets();
-  } catch (err) {
-    entry.errors.push(`markets: ${err.message}`);
+  // 3. Market data once per run, shared by all runs (each venue a run needs: the main one, and xyz for the AI runs since
+  //    2026-12-07); 5-min candles fetched only for coins that pass the cheap checks.
+  const mkts = [];
+  for (const dex of dexesOf(k.variants.map((v) => universeOf(k, v)))) {
+    try {
+      mkts.push(...(await markets(dex)));
+    } catch (err) {
+      entry.errors.push(`markets${dex ? ` ${dex}` : ''}: ${err.message}`);
+    }
   }
   const byCoin = new Map(mkts.map((m) => [m.coin, m]));
   const c5Cache = new Map();
@@ -233,18 +240,19 @@ export async function runPerps({ cfg, dryRun, dataDir, cacheDir, reportPath, log
 
     const rows = [];
     const rejects = {};
+    const pool = mkts.filter((m) => inUniverse(m, universeOf(k, v)));
     try {
       if (run.status !== 'active') h.decision ??= run.status.toUpperCase();
       else if (run.position) h.decision = 'HOLD';
       else if (run.per === 'day' && run.day.goalMetAt) h.decision = 'NO TRADE (daily goal met)';
-      else if (!mkts.length) h.decision = 'NO TRADE (no market data)';
+      else if (!pool.length) h.decision = 'NO TRADE (no market data)';
       else {
         const cooldown = new Set(run.trades.filter((t) => now - Date.parse(t.exitAt ?? t.decidedAt) < k.cooldownHours * HOUR).map((t) => t.coin));
         const taken = new Set(runs.filter((o) => o !== run && o.position).map((o) => o.position.coin));
         const goalNetPct = (goalBankroll(run) / run.cash - 1) * 100;
         const targetNetPct = Math.min(run.targetNetPct, goalNetPct);
-        for (const m of mkts) {
-          const why = marketFailure(m, entryOf(k, v), k.leverage) ??(cooldown.has(m.coin) ? 'traded in the cooldown window' : taken.has(m.coin) ? 'held by the other run' : null);
+        for (const m of pool) {
+          const why = marketFailure(m, entryOf(k, v), k.leverage) ?? (cooldown.has(m.coin) ? 'traded in the cooldown window' : taken.has(m.coin) ? 'held by another run' : null);
           if (why) {
             rejects[why] = (rejects[why] ?? 0) + 1;
             continue;

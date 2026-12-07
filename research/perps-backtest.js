@@ -6,7 +6,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { markets, candles } from '../src/perps/hl.js';
+import { markets, candles, inUniverse, dexesOf } from '../src/perps/hl.js';
+import { universeOf } from '../src/perps/engine.js';
 import { marketFailure, evaluate } from '../src/perps/signal.js';
 import { openPerp, replayPerp } from '../src/perps/sim.js';
 
@@ -15,7 +16,7 @@ const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
 const k = cfg.perps;
 // Overrides: hold=H (time limit in hours), dayMode=goal|firstTarget|oneTrade (Conservative: stop for the day when the day is up
 // the target / after the first target sale / after any one trade), any other key=value goes to perps.entry.
-const args = Object.fromEntries(process.argv.slice(3).map((a) => a.split('=')).map(([key, v]) => [key, v === 'true' ? true : v === 'false' ? false : isNaN(Number(v)) ? v : Number(v)]));
+const args = Object.fromEntries(process.argv.slice(3).filter((a) => !a.startsWith('--')).map((a) => a.split('=')).map(([key, v]) => [key, v === 'true' ? true : v === 'false' ? false : isNaN(Number(v)) ? v : Number(v)]));
 const { hold, dayMode, ...entryArgs } = args; // without overrides each run uses its own settings (variant maxHoldHours, dayStop)
 const e = { ...k.entry, ...entryArgs };
 const M5 = 5 * 60e3, H = 3600e3;
@@ -23,8 +24,14 @@ const FUNDING_PER_HOUR = 0.0000125; // 0.00125%/h, Hyperliquid's usual baseline,
 const days = Number(process.argv[2] ?? 16);
 
 const now = Date.now();
-const mkts = (await markets()).filter((m) => !marketFailure(m, e, k.leverage));
-console.log(`${mkts.length} coins pass today's universe checks: ${mkts.map((m) => m.coin).join(' ')}`);
+// Each run screens its own universe (since 2026-12-07 the AI runs trade AI stock perps on xyz; the others crypto perps).
+// --only=ai (or any id fragment) runs just the matching variants.
+const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
+const variants = k.variants.filter((v) => !only || v.id.includes(only));
+const all = [];
+for (const dex of dexesOf(variants.map((v) => universeOf(k, v)))) all.push(...(await markets(dex)));
+const mkts = all.filter((m) => variants.some((v) => inUniverse(m, universeOf(k, v))) && !marketFailure(m, e, k.leverage));
+console.log(`${mkts.length} markets pass today's universe checks: ${mkts.map((m) => m.coin).join(' ')}`);
 const data = new Map();
 for (const m of mkts) data.set(m.coin, (await candles(m.coin, '5m', now - 5000 * M5, now)).filter((c) => c.t + M5 <= now));
 const start = Math.max(...[...data.values()].map((cs) => cs[0]?.t ?? now)) + 25 * H; // 24h of history needed before the first decision
@@ -42,7 +49,7 @@ function quick(cs, i) {
   return e.lax || (surge >= e.minVolumeSurge && Math.abs(chg15) >= e.minMove15Pct && Math.abs(chg15) <= e.maxMove15Pct) ? w : null;
 }
 
-const runs = k.variants.map((v) => ({ v, cash: v.seedUsd, busyUntil: 0, pos: null, trades: [], day: null, daysMet: 0, dayCount: 0, lastTraded: new Map() }));
+const runs = variants.map((v) => ({ v, pool: mkts.filter((m) => inUniverse(m, universeOf(k, v))), cash: v.seedUsd, busyUntil: 0, pos: null, trades: [], day: null, daysMet: 0, dayCount: 0, lastTraded: new Map() }));
 const localDay = (t) => new Intl.DateTimeFormat('en-CA', { timeZone: cfg.displayTimezone }).format(new Date(t));
 
 for (let t = Math.ceil(from / (15 * 60e3)) * 15 * 60e3; t < now - 3 * H; t += 15 * 60e3) {
@@ -55,7 +62,7 @@ for (let t = Math.ceil(from / (15 * 60e3)) * 15 * 60e3; t < now - 3 * H; t += 15
     if (run.v.per === 'day' && run.day.met) continue;
     const taken = new Set(runs.filter((o) => o !== run && o.busyUntil > t).map((o) => o.pos));
     let best = null;
-    for (const m of mkts) {
+    for (const m of run.pool) {
       const cs = data.get(m.coin);
       const i = idx.get(m.coin).get(t - M5); // last completed candle at decision time
       if (i == null || i < 287 || taken.has(m.coin) || t - (run.lastTraded.get(m.coin) ?? -Infinity) < k.cooldownHours * H) continue;
@@ -70,14 +77,18 @@ for (let t = Math.ceil(from / (15 * 60e3)) * 15 * 60e3; t < now - 3 * H; t += 15
     if (!fill) continue;
     const d = r.side === 'long' ? 1 : -1;
     const p = openPerp({ marginUsd: run.cash, leverage: k.leverage, side: r.side, entryPx: fill.o * (1 + (d * m.spreadPct) / 200), takerPct: k.fees.takerPct, mmrPct: m.mmrPct, stopFraction: k.stopLoss?.beforeLiquidationFraction ?? null });
+    // No time limit (null, the live setting since 2026-11-17): the trade runs to the target or the stop, however long; one still
+    // open when the data ends is marked at the last price and ends the run's replay.
     const holdH = hold ?? run.v.maxHoldHours ?? k.maxHoldHours;
-    const closeAt = fill.t + holdH * H;
-    const res = replayPerp(p, cs.slice(i + 1, i + 1 + holdH * 12 + 1), {}, { targetNetPct: run.v.targetNetPct, ...k.fees, slipPct: m.spreadPct / 2, stopSlipPct: k.stopLoss?.extraSlipPct ?? 0, fundingRatePerHour: FUNDING_PER_HOUR * d, closeAtMs: closeAt, nowMs: closeAt });
-    run.trades.push({ t: new Date(t).toISOString().slice(5, 16), coin: m.coin, side: r.side, score: r.score, reason: res.reason, netPct: res.netPct, mins: Math.round((res.exitAt - fill.t) / 60e3) });
+    const closeAt = holdH ? fill.t + holdH * H : Infinity;
+    const after = holdH ? cs.slice(i + 1, i + 1 + holdH * 12 + 1) : cs.slice(i + 1);
+    let res = replayPerp(p, after, {}, { targetNetPct: run.v.targetNetPct, ...k.fees, slipPct: m.spreadPct / 2, stopSlipPct: k.stopLoss?.extraSlipPct ?? 0, fundingRatePerHour: FUNDING_PER_HOUR * d, closeAtMs: closeAt, nowMs: holdH ? closeAt : now });
+    if (!res.closed) res = { ...res.mark, reason: 'still open at the end (marked)', exitAt: Infinity, openEnd: true };
+    run.trades.push({ t: new Date(t).toISOString().slice(5, 16), coin: m.coin, side: r.side, score: r.score, reason: res.reason, netPct: res.netPct, mins: res.openEnd ? Math.round((after.at(-1).t - fill.t) / 60e3) : Math.round((res.exitAt - fill.t) / 60e3) });
     run.cash = res.proceeds;
     run.pos = m.coin;
     run.lastTraded.set(m.coin, t);
-    run.busyUntil = Math.ceil((res.exitAt + 1) / (15 * 60e3)) * 15 * 60e3;
+    run.busyUntil = res.openEnd ? Infinity : Math.ceil((res.exitAt + 1) / (15 * 60e3)) * 15 * 60e3;
     if (run.v.per === 'day') {
       run.day.trades = (run.day.trades ?? 0) + 1;
       (run.tradesPerDay ??= {})[run.day.date] = run.day.trades;
