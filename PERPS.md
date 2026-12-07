@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Mon, Dec 7, 00:15 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Mon, Dec 7, 00:30 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid perp; open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -11,14 +11,14 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $110 → **$192.54** (+75.0%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $110 → **$198.71** (+80.6%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5110.00 |
-| Trades | 16: 14 at target, 0 at the time limit, 2 stopped, 0 liquidated |
-| Days the daily goal was met | 14 of 22 |
-| Open | **LONG XRP** 10x, margin $174.42, entry $0.7749, target $0.7862, liquidation $0.7153, now +10.4%, held 16.5h |
+| Trades | 17: 15 at target, 0 at the time limit, 2 stopped, 0 liquidated |
+| Days the daily goal was met | 15 of 22 |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
+| 17 | Dec 6, 07:47 | XRP | long | +13.93% target | 16.68h | -17.5% | $1.05 | +13.9% ($24.30) | $198.71 |
 | 16 | Dec 5, 07:02 | ETH | short | +13.93% target | 0.19h | -2.0% | $0.92 | +13.9% ($21.33) | $174.42 |
 | 15 | Dec 4, 03:02 | XRP | short | +13.93% target | 1.91h | -10.1% | $0.80 | +13.9% ($18.72) | $153.09 |
 | 14 | Nov 30, 09:02 | ETH | short | +13.93% target | 63.46h | -55.5% | $0.71 | +13.9% ($16.43) | $134.37 |
@@ -40,10 +40,10 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$46.05** (+84.2%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$44.35** (+77.4%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
 | Trades | 33: 28 at target, 0 at the time limit, 5 stopped, 0 liquidated |
-| Open | **SHORT BTC** 10x, margin $70.93, entry $46034.48, target $45095.02, liquidation $50012.77, now -35.1%, held 15.5h |
+| Open | **SHORT BTC** 10x, margin $70.93, entry $46034.48, target $45095.62, liquidation $50012.77, now -37.5%, held 15.7h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
