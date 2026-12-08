@@ -629,10 +629,10 @@
     "state": {
      "worstNetPct": -59.2697819925051,
      "peakNetPct": 9.698976457625545,
-     "lastPx": 47547,
-     "lastAt": 1796709600000,
-     "fundingUsd": -0.36263740398801997,
-     "fundedThrough": 1796706000000
+     "lastPx": 47499,
+     "lastAt": 1796710500000,
+     "fundingUsd": -0.37179517099036025,
+     "fundedThrough": 1796709600000
     },
     "fill": {
      "at": "2026-12-06T13:47:00.000Z",
@@ -642,12 +642,12 @@
     "liqPx": 50012.769277234576,
     "stopPx": 49614.94043071112,
     "targetPx": 45109.8448026742,
-    "checkedThrough": 1796709540000,
+    "checkedThrough": 1796710440000,
     "mark": {
-     "at": "2026-12-08T06:00:00.000Z",
-     "px": 47547,
-     "netPct": -33.29,
-     "proceeds": 47.31
+     "at": "2026-12-08T06:15:00.000Z",
+     "px": 47499,
+     "netPct": -32.24,
+     "proceeds": 48.06
     }
    },
    "trades": [
@@ -1493,8 +1493,43 @@
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
    "status": "active",
-   "cash": 60.5603,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "xyz:CXMT",
+    "side": "long",
+    "decidedAt": "2026-12-08T06:15:18.842Z",
+    "markPxAtDecision": 5.9477,
+    "marginUsd": 60.5603,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0076,
+    "fundingPctPerHour": 0.006109,
+    "targetNetPct": 13.93,
+    "maxHoldHours": null,
+    "score": 51.4,
+    "entry": {
+     "coin": "xyz:CXMT",
+     "markPx": 5.9477,
+     "dayVolumeUsd": 11589333,
+     "oiUsd": 13355735,
+     "spreadPct": 0.015,
+     "fundingPctPerHour": 0.0061,
+     "mmrPct": 5,
+     "side": "long",
+     "chg15": 0.68,
+     "chg60": 0.34,
+     "chg4h": 3.08,
+     "surge": 3.3,
+     "typical2hPct": 1.49,
+     "targetMovePct": 1.45,
+     "worstAdverse2hPct": 2.84,
+     "liqDistPct": 5.26,
+     "oiChgPct": null,
+     "score": 51.4,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
