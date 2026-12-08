@@ -15,8 +15,43 @@
    "leverage": 10,
    "startedAt": "2026-11-17T02:15:24.597Z",
    "status": "active",
-   "cash": 198.7128,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "SUI",
+    "side": "long",
+    "decidedAt": "2026-12-08T06:30:34.109Z",
+    "markPxAtDecision": 0.59872,
+    "marginUsd": 198.7128,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0159,
+    "fundingPctPerHour": 0.00125,
+    "targetNetPct": 13.93,
+    "maxHoldHours": null,
+    "score": 53.3,
+    "entry": {
+     "coin": "SUI",
+     "markPx": 0.59872,
+     "dayVolumeUsd": 6227109,
+     "oiUsd": 13574683,
+     "spreadPct": 0.032,
+     "fundingPctPerHour": 0.0013,
+     "mmrPct": 5,
+     "side": "long",
+     "chg15": 0.47,
+     "chg60": 1.09,
+     "chg4h": 0.87,
+     "surge": 3.09,
+     "typical2hPct": 1.55,
+     "targetMovePct": 1.45,
+     "worstAdverse2hPct": 2.96,
+     "liqDistPct": 5.26,
+     "oiChgPct": null,
+     "score": 53.3,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
@@ -629,8 +664,8 @@
     "state": {
      "worstNetPct": -59.2697819925051,
      "peakNetPct": 9.698976457625545,
-     "lastPx": 47499,
-     "lastAt": 1796710500000,
+     "lastPx": 47602,
+     "lastAt": 1796711400000,
      "fundingUsd": -0.37179517099036025,
      "fundedThrough": 1796709600000
     },
@@ -641,13 +676,13 @@
     },
     "liqPx": 50012.769277234576,
     "stopPx": 49614.94043071112,
-    "targetPx": 45109.8448026742,
-    "checkedThrough": 1796710440000,
+    "targetPx": 45110.439063535065,
+    "checkedThrough": 1796711340000,
     "mark": {
-     "at": "2026-12-08T06:15:00.000Z",
-     "px": 47499,
-     "netPct": -32.24,
-     "proceeds": 48.06
+     "at": "2026-12-08T06:30:00.000Z",
+     "px": 47602,
+     "netPct": -34.48,
+     "proceeds": 46.48
     }
    },
    "trades": [
@@ -1528,7 +1563,27 @@
      "score": 51.4,
      "reason": null
     },
-    "state": {}
+    "state": {
+     "worstNetPct": -1.3794618598893278,
+     "peakNetPct": 5.1438177712085675,
+     "lastPx": 5.9774,
+     "lastAt": 1796711400000
+    },
+    "fill": {
+     "at": "2026-12-08T06:17:00.000Z",
+     "px": 5.9452518048,
+     "candleT": 1796710620000
+    },
+    "liqPx": 5.632343815073685,
+    "stopPx": 5.663634614046316,
+    "targetPx": 6.031649273143995,
+    "checkedThrough": 1796711340000,
+    "mark": {
+     "at": "2026-12-08T06:30:00.000Z",
+     "px": 5.9774,
+     "netPct": 4.43,
+     "proceeds": 63.24
+    }
    },
    "trades": [
     {
