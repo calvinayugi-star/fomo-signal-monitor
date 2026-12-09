@@ -53,8 +53,8 @@
     "state": {
      "worstNetPct": -33.90258434629666,
      "peakNetPct": 7.217100070780186,
-     "lastPx": 0.59815,
-     "lastAt": 1796822100000,
+     "lastPx": 0.59942,
+     "lastAt": 1796823000000,
      "fundingUsd": 0.7592017613713867,
      "fundedThrough": 1796821200000
     },
@@ -65,13 +65,13 @@
     },
     "liqPx": 0.5669859259042105,
     "stopPx": 0.5701358477147895,
-    "targetPx": 0.6074036490532218,
-    "checkedThrough": 1796822040000,
+    "targetPx": 0.60741112917524,
+    "checkedThrough": 1796822940000,
     "mark": {
-     "at": "2026-12-09T13:15:00.000Z",
-     "px": 0.59815,
-     "netPct": -2,
-     "proceeds": 194.74
+     "at": "2026-12-09T13:30:00.000Z",
+     "px": 0.59942,
+     "netPct": 0.12,
+     "proceeds": 198.95
     }
    },
    "trades": [
@@ -653,8 +653,43 @@
    "leverage": 10,
    "startedAt": "2026-11-17T02:15:24.597Z",
    "status": "active",
-   "cash": 14.9556,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "ZEC",
+    "side": "long",
+    "decidedAt": "2026-12-09T13:30:24.211Z",
+    "markPxAtDecision": 794,
+    "marginUsd": 14.9556,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0149,
+    "fundingPctPerHour": -0.00065017,
+    "targetNetPct": 20,
+    "maxHoldHours": null,
+    "score": 66.6,
+    "entry": {
+     "coin": "ZEC",
+     "markPx": 794,
+     "dayVolumeUsd": 170947807,
+     "oiUsd": 191862478,
+     "spreadPct": 0.03,
+     "fundingPctPerHour": -0.0007,
+     "mmrPct": 5,
+     "side": "long",
+     "chg15": 0.77,
+     "chg60": 2.37,
+     "chg4h": 5.07,
+     "surge": 2.51,
+     "typical2hPct": 2.78,
+     "targetMovePct": 2.06,
+     "worstAdverse2hPct": 3.68,
+     "liqDistPct": 5.26,
+     "oiChgPct": null,
+     "score": 66.6,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
