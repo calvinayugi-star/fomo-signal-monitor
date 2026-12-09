@@ -54,7 +54,7 @@
      "worstNetPct": -33.90258434629666,
      "peakNetPct": 7.217100070780186,
      "lastPx": 0.58546,
-     "lastAt": 1796794200000,
+     "lastAt": 1796795100000,
      "fundingUsd": 0.5639997721352963,
      "fundedThrough": 1796792400000
     },
@@ -66,9 +66,9 @@
     "liqPx": 0.5669859259042105,
     "stopPx": 0.5701358477147895,
     "targetPx": 0.6073523292302483,
-    "checkedThrough": 1796794140000,
+    "checkedThrough": 1796795040000,
     "mark": {
-     "at": "2026-12-09T05:30:00.000Z",
+     "at": "2026-12-09T05:45:00.000Z",
      "px": 0.58546,
      "netPct": -23.09,
      "proceeds": 152.82
@@ -691,8 +691,8 @@
     "state": {
      "worstNetPct": -59.2697819925051,
      "peakNetPct": 9.698976457625545,
-     "lastPx": 47571,
-     "lastAt": 1796794200000,
+     "lastPx": 47623,
+     "lastAt": 1796795100000,
      "fundingUsd": -0.5816195124942207,
      "fundedThrough": 1796792400000
     },
@@ -704,12 +704,12 @@
     "liqPx": 50012.769277234576,
     "stopPx": 49614.94043071112,
     "targetPx": 45124.05487116392,
-    "checkedThrough": 1796794140000,
+    "checkedThrough": 1796795040000,
     "mark": {
-     "at": "2026-12-09T05:30:00.000Z",
-     "px": 47571,
-     "netPct": -33.51,
-     "proceeds": 47.16
+     "at": "2026-12-09T05:45:00.000Z",
+     "px": 47623,
+     "netPct": -34.64,
+     "proceeds": 46.36
     }
    },
    "trades": [
@@ -1555,65 +1555,8 @@
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "xyz:CXMT",
-    "side": "long",
-    "decidedAt": "2026-12-08T06:15:18.842Z",
-    "markPxAtDecision": 5.9477,
-    "marginUsd": 60.5603,
-    "leverage": 10,
-    "mmrPct": 5,
-    "slipPct": 0.0076,
-    "fundingPctPerHour": 0.006109,
-    "targetNetPct": 13.93,
-    "maxHoldHours": null,
-    "score": 51.4,
-    "entry": {
-     "coin": "xyz:CXMT",
-     "markPx": 5.9477,
-     "dayVolumeUsd": 11589333,
-     "oiUsd": 13355735,
-     "spreadPct": 0.015,
-     "fundingPctPerHour": 0.0061,
-     "mmrPct": 5,
-     "side": "long",
-     "chg15": 0.68,
-     "chg60": 0.34,
-     "chg4h": 3.08,
-     "surge": 3.3,
-     "typical2hPct": 1.49,
-     "targetMovePct": 1.45,
-     "worstAdverse2hPct": 2.84,
-     "liqDistPct": 5.26,
-     "oiChgPct": null,
-     "score": 51.4,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -21.509847097125945,
-     "peakNetPct": 9.615963085311797,
-     "lastPx": 5.9807,
-     "lastAt": 1796794200000,
-     "fundingUsd": 0.846508896877877,
-     "fundedThrough": 1796792400000
-    },
-    "fill": {
-     "at": "2026-12-08T06:17:00.000Z",
-     "px": 5.9452518048,
-     "candleT": 1796710620000
-    },
-    "liqPx": 5.632343815073685,
-    "stopPx": 5.663634614046316,
-    "targetPx": 6.0399607636195665,
-    "checkedThrough": 1796794140000,
-    "mark": {
-     "at": "2026-12-09T05:30:00.000Z",
-     "px": 5.9807,
-     "netPct": 3.59,
-     "proceeds": 62.73
-    }
-   },
+   "cash": 68.9963,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -1639,11 +1582,37 @@
      "targetHit": false,
      "score": 53.1,
      "newBankroll": 60.5603
+    },
+    {
+     "n": 2,
+     "coin": "xyz:CXMT",
+     "side": "long",
+     "decidedAt": "2026-12-08T06:15:18.842Z",
+     "fillAt": "2026-12-08T06:17:00.000Z",
+     "exitAt": "2026-12-09T05:34:30.000Z",
+     "holdHours": 23.29,
+     "reason": "+13.93% target",
+     "entryPx": 5.9452518048,
+     "exitPx": 6.0399607636195665,
+     "liqPx": 5.632343815073685,
+     "stopPx": 5.663634614046316,
+     "marginUsd": 60.5603,
+     "notionalUsd": 605.6,
+     "feesUsd": 0.3648,
+     "fundingUsd": 0.8465,
+     "netUsd": 8.436,
+     "netPct": 13.93,
+     "peakNetPct": 11.9,
+     "worstNetPct": -21.51,
+     "targetHit": true,
+     "score": 51.4,
+     "newBankroll": 68.9963
     }
    ],
    "day": {
     "date": "2026-12-09",
-    "startBankroll": 57.83
+    "startBankroll": 57.83,
+    "goalMetAt": "2026-12-09T05:45:19.596Z"
    },
    "days": [
     {
@@ -1730,8 +1699,8 @@
     "state": {
      "worstNetPct": -42.05797798651736,
      "peakNetPct": 7.266226622194461,
-     "lastPx": 46.197,
-     "lastAt": 1796794200000,
+     "lastPx": 46.234,
+     "lastAt": 1796795100000,
      "fundingUsd": -0.09088298122831454,
      "fundedThrough": 1796792400000
     },
@@ -1743,12 +1712,12 @@
     "liqPx": 47.743134459428575,
     "stopPx": 47.52612021188572,
     "targetPx": 44.914680438454305,
-    "checkedThrough": 1796794140000,
+    "checkedThrough": 1796795040000,
     "mark": {
-     "at": "2026-12-09T05:30:00.000Z",
-     "px": 46.197,
-     "netPct": -14.58,
-     "proceeds": 93.96
+     "at": "2026-12-09T05:45:00.000Z",
+     "px": 46.234,
+     "netPct": -15.4,
+     "proceeds": 93.07
     }
    },
    "trades": [],
