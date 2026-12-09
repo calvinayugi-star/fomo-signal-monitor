@@ -53,8 +53,8 @@
     "state": {
      "worstNetPct": -33.90258434629666,
      "peakNetPct": 7.217100070780186,
-     "lastPx": 0.58731,
-     "lastAt": 1796811300000,
+     "lastPx": 0.59023,
+     "lastAt": 1796812200000,
      "fundingUsd": 0.6855616512481794,
      "fundedThrough": 1796810400000
     },
@@ -65,13 +65,13 @@
     },
     "liqPx": 0.5669859259042105,
     "stopPx": 0.5701358477147895,
-    "targetPx": 0.6073816320006639,
-    "checkedThrough": 1796811240000,
+    "targetPx": 0.6073889468478909,
+    "checkedThrough": 1796812140000,
     "mark": {
-     "at": "2026-12-09T10:15:00.000Z",
-     "px": 0.58731,
-     "netPct": -20.06,
-     "proceeds": 158.84
+     "at": "2026-12-09T10:30:00.000Z",
+     "px": 0.59023,
+     "netPct": -15.19,
+     "proceeds": 168.53
     }
    },
    "trades": [
@@ -689,10 +689,10 @@
      "reason": null
     },
     "state": {
-     "worstNetPct": -59.2697819925051,
+     "worstNetPct": -69.39663944320266,
      "peakNetPct": 9.698976457625545,
-     "lastPx": 48444,
-     "lastAt": 1796811300000,
+     "lastPx": 48677,
+     "lastAt": 1796812200000,
      "fundingUsd": -0.6278557583906372,
      "fundedThrough": 1796810400000
     },
@@ -703,13 +703,13 @@
     },
     "liqPx": 50012.769277234576,
     "stopPx": 49614.94043071112,
-    "targetPx": 45126.45334889226,
-    "checkedThrough": 1796811240000,
+    "targetPx": 45127.05520861331,
+    "checkedThrough": 1796812140000,
     "mark": {
-     "at": "2026-12-09T10:15:00.000Z",
-     "px": 48444,
-     "netPct": -52.41,
-     "proceeds": 33.75
+     "at": "2026-12-09T10:30:00.000Z",
+     "px": 48677,
+     "netPct": -57.48,
+     "proceeds": 30.16
     }
    },
    "trades": [
@@ -1661,66 +1661,35 @@
    "leverage": 10,
    "startedAt": "2026-12-07T19:00:27.768Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "xyz:CRCL",
-    "side": "short",
-    "decidedAt": "2026-12-08T16:00:39.358Z",
-    "markPxAtDecision": 45.545,
-    "marginUsd": 110,
-    "leverage": 10,
-    "mmrPct": 5,
-    "slipPct": 0.0066,
-    "fundingPctPerHour": 0.000625,
-    "targetNetPct": 13.93,
-    "maxHoldHours": null,
-    "score": 53.1,
-    "entry": {
+   "cash": 60.7486,
+   "position": null,
+   "trades": [
+    {
+     "n": 1,
      "coin": "xyz:CRCL",
-     "markPx": 45.545,
-     "dayVolumeUsd": 26881324,
-     "oiUsd": 46108629,
-     "spreadPct": 0.013,
-     "fundingPctPerHour": 0.0006,
-     "mmrPct": 5,
      "side": "short",
-     "chg15": -0.67,
-     "chg60": -0.95,
-     "chg4h": -1.64,
-     "surge": 2.41,
-     "typical2hPct": 1.68,
-     "targetMovePct": 1.45,
-     "worstAdverse2hPct": 3.07,
-     "liqDistPct": 4.76,
-     "oiChgPct": null,
+     "decidedAt": "2026-12-08T16:00:39.358Z",
+     "fillAt": "2026-12-08T16:02:00.000Z",
+     "exitAt": "2026-12-09T10:22:30.000Z",
+     "holdHours": 18.34,
+     "reason": "stop-loss before liquidation",
+     "entryPx": 45.572991984,
+     "exitPx": 47.57678305603159,
+     "liqPx": 47.743134459428575,
+     "stopPx": 47.52612021188572,
+     "marginUsd": 110,
+     "notionalUsd": 1100,
+     "feesUsd": 1.0118,
+     "fundingUsd": -0.1261,
+     "netUsd": -49.2514,
+     "netPct": -44.77,
+     "peakNetPct": 7.27,
+     "worstNetPct": -43.66,
+     "targetHit": false,
      "score": 53.1,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -42.05797798651736,
-     "peakNetPct": 7.266226622194461,
-     "lastPx": 46.98,
-     "lastAt": 1796811300000,
-     "fundingUsd": -0.12605164539156938,
-     "fundedThrough": 1796810400000
-    },
-    "fill": {
-     "at": "2026-12-08T16:02:00.000Z",
-     "px": 45.572991984,
-     "candleT": 1796745720000
-    },
-    "liqPx": 47.743134459428575,
-    "stopPx": 47.52612021188572,
-    "targetPx": 44.91584449509581,
-    "checkedThrough": 1796811240000,
-    "mark": {
-     "at": "2026-12-09T10:15:00.000Z",
-     "px": 46.98,
-     "netPct": -31.74,
-     "proceeds": 75.08
+     "newBankroll": 60.7486
     }
-   },
-   "trades": [],
+   ],
    "day": {
     "date": "2026-12-09",
     "startBankroll": 95.88
