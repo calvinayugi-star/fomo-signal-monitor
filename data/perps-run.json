@@ -622,8 +622,43 @@
    "leverage": 10,
    "startedAt": "2026-11-17T02:15:24.597Z",
    "status": "active",
-   "cash": 7.5802,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "kPEPE",
+    "side": "long",
+    "decidedAt": "2026-12-09T21:00:29.095Z",
+    "markPxAtDecision": 0.003641,
+    "marginUsd": 7.5802,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0137,
+    "fundingPctPerHour": -0.00518417,
+    "targetNetPct": 20,
+    "maxHoldHours": null,
+    "score": 61.5,
+    "entry": {
+     "coin": "kPEPE",
+     "markPx": 0.003641,
+     "dayVolumeUsd": 11168521,
+     "oiUsd": 14398988,
+     "spreadPct": 0.027,
+     "fundingPctPerHour": -0.0052,
+     "mmrPct": 5,
+     "side": "long",
+     "chg15": 0.86,
+     "chg60": 0.52,
+     "chg4h": -0.44,
+     "surge": 3.06,
+     "typical2hPct": 2.15,
+     "targetMovePct": 2.06,
+     "worstAdverse2hPct": 3.16,
+     "liqDistPct": 5.26,
+     "oiChgPct": null,
+     "score": 61.5,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
@@ -1623,8 +1658,43 @@
    "leverage": 10,
    "startedAt": "2026-12-07T19:00:27.768Z",
    "status": "active",
-   "cash": 60.7486,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "xyz:HOOD",
+    "side": "long",
+    "decidedAt": "2026-12-09T21:00:29.095Z",
+    "markPxAtDecision": 74.378,
+    "marginUsd": 60.7486,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0363,
+    "fundingPctPerHour": 0.000625,
+    "targetNetPct": 13.93,
+    "maxHoldHours": null,
+    "score": 65.3,
+    "entry": {
+     "coin": "xyz:HOOD",
+     "markPx": 74.378,
+     "dayVolumeUsd": 6590860,
+     "oiUsd": 6898746,
+     "spreadPct": 0.073,
+     "fundingPctPerHour": 0.0006,
+     "mmrPct": 5,
+     "side": "long",
+     "chg15": 1.54,
+     "chg60": 1.86,
+     "chg4h": 4.38,
+     "surge": 2.69,
+     "typical2hPct": 1.6,
+     "targetMovePct": 1.45,
+     "worstAdverse2hPct": 2.66,
+     "liqDistPct": 5.26,
+     "oiChgPct": null,
+     "score": 65.3,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
@@ -1719,7 +1789,27 @@
      "score": 64.1,
      "reason": null
     },
-    "state": {}
+    "state": {
+     "worstNetPct": -4.666228557497963,
+     "peakNetPct": 5.5355331355224004,
+     "lastPx": 70.049,
+     "lastAt": 1796850000000
+    },
+    "fill": {
+     "at": "2026-12-09T20:47:00.000Z",
+     "px": 69.66248295000001,
+     "candleT": 1796849220000
+    },
+    "liqPx": 65.99603647894739,
+    "stopPx": 66.36268112605265,
+    "targetPx": 71.09774538813572,
+    "checkedThrough": 1796849940000,
+    "mark": {
+     "at": "2026-12-09T21:00:00.000Z",
+     "px": 70.049,
+     "netPct": 4.6,
+     "proceeds": 14.43
+    }
    },
    "trades": [
     {
