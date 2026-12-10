@@ -53,10 +53,10 @@
     "state": {
      "worstNetPct": -34.68760415568945,
      "peakNetPct": 9.976921746468829,
-     "lastPx": 92.747,
-     "lastAt": 1796922000000,
-     "fundingUsd": 0.2514568233552641,
-     "fundedThrough": 1796918400000
+     "lastPx": 92.311,
+     "lastAt": 1796922900000,
+     "fundingUsd": 0.27923077161716003,
+     "fundedThrough": 1796922000000
     },
     "fill": {
      "at": "2026-12-10T07:02:00.000Z",
@@ -66,12 +66,12 @@
     "liqPx": 89.58224542263157,
     "stopPx": 90.07992456386842,
     "targetPx": 95.94369007569865,
-    "checkedThrough": 1796921940000,
+    "checkedThrough": 1796922840000,
     "mark": {
-     "at": "2026-12-10T17:00:00.000Z",
-     "px": 92.747,
-     "netPct": -20.25,
-     "proceeds": 180.55
+     "at": "2026-12-10T17:15:00.000Z",
+     "px": 92.311,
+     "netPct": -24.87,
+     "proceeds": 170.09
     }
    },
    "trades": [
@@ -684,8 +684,43 @@
    "leverage": 10,
    "startedAt": "2026-11-17T02:15:24.597Z",
    "status": "active",
-   "cash": 10.9154,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "HYPE",
+    "side": "short",
+    "decidedAt": "2026-12-10T17:15:21.318Z",
+    "markPxAtDecision": 61.911,
+    "marginUsd": 10.9154,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0008,
+    "fundingPctPerHour": 0.00125,
+    "targetNetPct": 20,
+    "maxHoldHours": null,
+    "score": 71.5,
+    "entry": {
+     "coin": "HYPE",
+     "markPx": 61.911,
+     "dayVolumeUsd": 382680138,
+     "oiUsd": 1141358124,
+     "spreadPct": 0.002,
+     "fundingPctPerHour": 0.0013,
+     "mmrPct": 5,
+     "side": "short",
+     "chg15": -1.55,
+     "chg60": -1.49,
+     "chg4h": -3.4,
+     "surge": 3.37,
+     "typical2hPct": 2.13,
+     "targetMovePct": 2.06,
+     "worstAdverse2hPct": 3.06,
+     "liqDistPct": 4.76,
+     "oiChgPct": null,
+     "score": 71.5,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
@@ -1667,10 +1702,10 @@
     "state": {
      "worstNetPct": -31.09136570506491,
      "peakNetPct": 13.108167524220523,
-     "lastPx": 120.36,
-     "lastAt": 1796922000000,
-     "fundingUsd": -0.04135332909687263,
-     "fundedThrough": 1796918400000
+     "lastPx": 120.8,
+     "lastAt": 1796922900000,
+     "fundingUsd": -0.061924905849785716,
+     "fundedThrough": 1796922000000
     },
     "fill": {
      "at": "2026-12-10T14:47:00.000Z",
@@ -1680,12 +1715,12 @@
     "liqPx": 115.96221891473684,
     "stopPx": 116.60645346426315,
     "targetPx": 124.17603206308124,
-    "checkedThrough": 1796921940000,
+    "checkedThrough": 1796922840000,
     "mark": {
-     "at": "2026-12-10T17:00:00.000Z",
-     "px": 120.36,
-     "netPct": -17.65,
-     "proceeds": 56.82
+     "at": "2026-12-10T17:15:00.000Z",
+     "px": 120.8,
+     "netPct": -14.03,
+     "proceeds": 59.32
     }
    },
    "trades": [
@@ -1835,8 +1870,10 @@
     "state": {
      "worstNetPct": -18.935547835731327,
      "peakNetPct": 3.461703794915568,
-     "lastPx": 47.308,
-     "lastAt": 1796922000000
+     "lastPx": 47.033,
+     "lastAt": 1796922900000,
+     "fundingUsd": -0.016394744734013728,
+     "fundedThrough": 1796922000000
     },
     "fill": {
      "at": "2026-12-10T16:02:00.000Z",
@@ -1846,12 +1883,12 @@
     "liqPx": 48.90129225142857,
     "stopPx": 48.67901365028572,
     "targetPx": 46.00036926487906,
-    "checkedThrough": 1796921940000,
+    "checkedThrough": 1796922840000,
     "mark": {
-     "at": "2026-12-10T17:00:00.000Z",
-     "px": 47.308,
-     "netPct": -14.42,
-     "proceeds": 26.17
+     "at": "2026-12-10T17:15:00.000Z",
+     "px": 47.033,
+     "netPct": -8.48,
+     "proceeds": 27.99
     }
    },
    "trades": [
