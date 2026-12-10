@@ -53,8 +53,8 @@
     "state": {
      "worstNetPct": -34.68760415568945,
      "peakNetPct": 9.976921746468829,
-     "lastPx": 92.821,
-     "lastAt": 1796928300000,
+     "lastPx": 92.898,
+     "lastAt": 1796929200000,
      "fundingUsd": 0.3070870205963959,
      "fundedThrough": 1796925600000
     },
@@ -66,12 +66,12 @@
     "liqPx": 89.58224542263157,
     "stopPx": 90.07992456386842,
     "targetPx": 95.94601396178155,
-    "checkedThrough": 1796928240000,
+    "checkedThrough": 1796929140000,
     "mark": {
-     "at": "2026-12-10T18:45:00.000Z",
-     "px": 92.821,
-     "netPct": -19.49,
-     "proceeds": 182.27
+     "at": "2026-12-10T19:00:00.000Z",
+     "px": 92.898,
+     "netPct": -18.68,
+     "proceeds": 184.11
     }
    },
    "trades": [
@@ -722,8 +722,8 @@
     "state": {
      "worstNetPct": -3.547437291764484,
      "peakNetPct": 15.230643735772894,
-     "lastPx": 61.412,
-     "lastAt": 1796928300000,
+     "lastPx": 61.243,
+     "lastAt": 1796929200000,
      "fundingUsd": -0.0013482373133344413,
      "fundedThrough": 1796925600000
     },
@@ -735,12 +735,12 @@
     "liqPx": 65.122621872,
     "stopPx": 64.8266099544,
     "targetPx": 60.88291489113312,
-    "checkedThrough": 1796928240000,
+    "checkedThrough": 1796929140000,
     "mark": {
-     "at": "2026-12-10T18:45:00.000Z",
-     "px": 61.412,
-     "netPct": 11.18,
-     "proceeds": 12.14
+     "at": "2026-12-10T19:00:00.000Z",
+     "px": 61.243,
+     "netPct": 13.9,
+     "proceeds": 12.43
     }
    },
    "trades": [
@@ -1822,65 +1822,8 @@
    "leverage": 10,
    "startedAt": "2026-12-07T19:00:27.768Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "xyz:CRCL",
-    "side": "short",
-    "decidedAt": "2026-12-10T16:00:28.212Z",
-    "markPxAtDecision": 46.558,
-    "marginUsd": 30.5839,
-    "leverage": 10,
-    "mmrPct": 5,
-    "slipPct": 0.0032,
-    "fundingPctPerHour": 0.00528858,
-    "targetNetPct": 13.93,
-    "maxHoldHours": null,
-    "score": 63.6,
-    "entry": {
-     "coin": "xyz:CRCL",
-     "markPx": 46.558,
-     "dayVolumeUsd": 29817391,
-     "oiUsd": 48647324,
-     "spreadPct": 0.006,
-     "fundingPctPerHour": 0.0053,
-     "mmrPct": 5,
-     "side": "short",
-     "chg15": -1.4,
-     "chg60": -3.97,
-     "chg4h": -2.94,
-     "surge": 1.9,
-     "typical2hPct": 2.2,
-     "targetMovePct": 1.45,
-     "worstAdverse2hPct": 3.21,
-     "liqDistPct": 4.76,
-     "oiChgPct": null,
-     "score": 63.6,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -18.935547835731327,
-     "peakNetPct": 12.548418352793487,
-     "lastPx": 46.244,
-     "lastAt": 1796928300000,
-     "fundingUsd": -0.032535498093592144,
-     "fundedThrough": 1796925600000
-    },
-    "fill": {
-     "at": "2026-12-10T16:02:00.000Z",
-     "px": 46.67850624,
-     "candleT": 1796918520000
-    },
-    "liqPx": 48.90129225142857,
-    "stopPx": 48.67901365028572,
-    "targetPx": 46.00533423232495,
-    "checkedThrough": 1796928240000,
-    "mark": {
-     "at": "2026-12-10T18:45:00.000Z",
-     "px": 46.244,
-     "netPct": 8.49,
-     "proceeds": 33.18
-    }
-   },
+   "cash": 34.8442,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -1931,11 +1874,37 @@
      "targetHit": false,
      "score": 65.3,
      "newBankroll": 30.5839
+    },
+    {
+     "n": 3,
+     "coin": "xyz:CRCL",
+     "side": "short",
+     "decidedAt": "2026-12-10T16:00:28.212Z",
+     "fillAt": "2026-12-10T16:02:00.000Z",
+     "exitAt": "2026-12-10T18:52:30.000Z",
+     "holdHours": 2.84,
+     "reason": "+13.93% target",
+     "entryPx": 46.67850624,
+     "exitPx": 46.00533423232495,
+     "liqPx": 48.90129225142857,
+     "stopPx": 48.67901365028572,
+     "marginUsd": 30.5839,
+     "notionalUsd": 305.84,
+     "feesUsd": 0.1828,
+     "fundingUsd": -0.0325,
+     "netUsd": 4.2603,
+     "netPct": 13.93,
+     "peakNetPct": 12.55,
+     "worstNetPct": -18.94,
+     "targetHit": true,
+     "score": 63.6,
+     "newBankroll": 34.8442
     }
    ],
    "day": {
     "date": "2026-12-10",
-    "startBankroll": 48.08
+    "startBankroll": 48.08,
+    "goalMetAt": "2026-12-10T19:00:30.705Z"
    },
    "days": [
     {
