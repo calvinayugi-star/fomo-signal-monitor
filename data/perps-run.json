@@ -53,8 +53,8 @@
     "state": {
      "worstNetPct": -13.494034475291947,
      "peakNetPct": 8.476626646297865,
-     "lastPx": 3.7267,
-     "lastAt": 1796964300000,
+     "lastPx": 3.7237,
+     "lastAt": 1796965200000,
      "fundingUsd": 0.007268862451373136,
      "fundedThrough": 1796961600000
     },
@@ -66,12 +66,12 @@
     "liqPx": 3.8884469150476195,
     "stopPx": 3.870772156342858,
     "targetPx": 3.657752846739999,
-    "checkedThrough": 1796964240000,
+    "checkedThrough": 1796965140000,
     "mark": {
-     "at": "2026-12-11T04:45:00.000Z",
-     "px": 3.7267,
-     "netPct": -5.03,
-     "proceeds": 108.65
+     "at": "2026-12-11T05:00:00.000Z",
+     "px": 3.7237,
+     "netPct": -4.22,
+     "proceeds": 109.58
     }
    },
    "trades": [
@@ -552,8 +552,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-10",
-    "startBankroll": 226.39
+    "date": "2026-12-11",
+    "startBankroll": 108.65
    },
    "days": [
     {
@@ -691,6 +691,11 @@
      "startBankroll": 151.75,
      "goalMetAt": "2026-12-09T14:45:22.812Z",
      "endBankroll": 226.39
+    },
+    {
+     "date": "2026-12-10",
+     "startBankroll": 226.39,
+     "endBankroll": 108.65
     }
    ]
   },
@@ -747,8 +752,8 @@
     "state": {
      "worstNetPct": -6.339613300763681,
      "peakNetPct": 17.89281639903612,
-     "lastPx": 2.6145,
-     "lastAt": 1796964300000,
+     "lastPx": 2.605,
+     "lastAt": 1796965200000,
      "fundingUsd": 0.031114141716917364,
      "fundedThrough": 1796961600000
     },
@@ -760,12 +765,12 @@
     "liqPx": 2.773326707276191,
     "stopPx": 2.760720676788572,
     "targetPx": 2.592112156697255,
-    "checkedThrough": 1796964240000,
+    "checkedThrough": 1796965140000,
     "mark": {
-     "at": "2026-12-11T04:45:00.000Z",
-     "px": 2.6145,
-     "netPct": 11.12,
-     "proceeds": 14.56
+     "at": "2026-12-11T05:00:00.000Z",
+     "px": 2.605,
+     "netPct": 14.71,
+     "proceeds": 15.03
     }
    },
    "trades": [
@@ -1774,8 +1779,8 @@
     "state": {
      "worstNetPct": -8.818522107991075,
      "peakNetPct": 10.389506887228706,
-     "lastPx": 121.45,
-     "lastAt": 1796964300000,
+     "lastPx": 121.23,
+     "lastAt": 1796965200000,
      "fundingUsd": -0.005751715532403664,
      "fundedThrough": 1796961600000
     },
@@ -1787,12 +1792,12 @@
     "liqPx": 127.71013174857144,
     "stopPx": 127.1296311497143,
     "targetPx": 120.13610983365817,
-    "checkedThrough": 1796964240000,
+    "checkedThrough": 1796965140000,
     "mark": {
-     "at": "2026-12-11T04:45:00.000Z",
-     "px": 121.45,
-     "netPct": 2.73,
-     "proceeds": 36.01
+     "at": "2026-12-11T05:00:00.000Z",
+     "px": 121.23,
+     "netPct": 4.54,
+     "proceeds": 36.64
     }
    },
    "trades": [
@@ -1873,8 +1878,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-10",
-    "startBankroll": 69
+    "date": "2026-12-11",
+    "startBankroll": 36.01
    },
    "days": [
     {
@@ -1892,6 +1897,11 @@
      "startBankroll": 57.83,
      "goalMetAt": "2026-12-09T05:45:19.596Z",
      "endBankroll": 69
+    },
+    {
+     "date": "2026-12-10",
+     "startBankroll": 69,
+     "endBankroll": 36.01
     }
    ]
   },
@@ -2009,9 +2019,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-10",
-    "startBankroll": 48.08,
-    "goalMetAt": "2026-12-10T19:00:30.705Z"
+    "date": "2026-12-11",
+    "startBankroll": 34.84
    },
    "days": [
     {
@@ -2028,6 +2037,12 @@
      "date": "2026-12-09",
      "startBankroll": 95.88,
      "endBankroll": 48.08
+    },
+    {
+     "date": "2026-12-10",
+     "startBankroll": 48.08,
+     "goalMetAt": "2026-12-10T19:00:30.705Z",
+     "endBankroll": 34.84
     }
    ]
   },
