@@ -570,9 +570,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-13",
-    "startBankroll": 94.56,
-    "goalMetAt": "2026-12-13T05:30:23.232Z"
+    "date": "2026-12-14",
+    "startBankroll": 81.65
    },
    "days": [
     {
@@ -726,6 +725,12 @@
      "date": "2026-12-12",
      "startBankroll": 130.35,
      "endBankroll": 94.56
+    },
+    {
+     "date": "2026-12-13",
+     "startBankroll": 94.56,
+     "goalMetAt": "2026-12-13T05:30:23.232Z",
+     "endBankroll": 81.65
     }
    ]
   },
@@ -782,8 +787,8 @@
     "state": {
      "worstNetPct": -41.04268025287367,
      "peakNetPct": 13.59318962611292,
-     "lastPx": 0.00367,
-     "lastAt": 1797223500000,
+     "lastPx": 0.003669,
+     "lastAt": 1797224400000,
      "fundingUsd": 0.16223572735104377,
      "fundedThrough": 1797220800000
     },
@@ -795,12 +800,12 @@
     "liqPx": 0.0034631059594736843,
     "stopPx": 0.003482345437026316,
     "targetPx": 0.003733435902916187,
-    "checkedThrough": 1797223440000,
+    "checkedThrough": 1797224340000,
     "mark": {
-     "at": "2026-12-14T04:45:00.000Z",
-     "px": 0.00367,
-     "netPct": 2.21,
-     "proceeds": 23.13
+     "at": "2026-12-14T05:00:00.000Z",
+     "px": 0.003669,
+     "netPct": 1.94,
+     "proceeds": 23.07
     }
    },
    "trades": [
@@ -1976,9 +1981,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-13",
-    "startBankroll": 20.58,
-    "goalMetAt": "2026-12-13T05:15:18.786Z"
+    "date": "2026-12-14",
+    "startBankroll": 22.01
    },
    "days": [
     {
@@ -2011,6 +2015,12 @@
      "date": "2026-12-12",
      "startBankroll": 19.27,
      "endBankroll": 20.58
+    },
+    {
+     "date": "2026-12-13",
+     "startBankroll": 20.58,
+     "goalMetAt": "2026-12-13T05:15:18.786Z",
+     "endBankroll": 22.01
     }
    ]
   },
@@ -2153,8 +2163,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-13",
-    "startBankroll": 22.86
+    "date": "2026-12-14",
+    "startBankroll": 19.24
    },
    "days": [
     {
@@ -2187,6 +2197,11 @@
      "date": "2026-12-12",
      "startBankroll": 25.89,
      "endBankroll": 22.86
+    },
+    {
+     "date": "2026-12-13",
+     "startBankroll": 22.86,
+     "endBankroll": 19.24
     }
    ]
   },
