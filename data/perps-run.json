@@ -813,8 +813,8 @@
     "state": {
      "worstNetPct": -41.04268025287367,
      "peakNetPct": 13.59318962611292,
-     "lastPx": 0.003581,
-     "lastAt": 1797276600000,
+     "lastPx": 0.003584,
+     "lastAt": 1797277500000,
      "fundingUsd": 0.20414660423396142,
      "fundedThrough": 1797274800000
     },
@@ -826,12 +826,12 @@
     "liqPx": 0.0034631059594736843,
     "stopPx": 0.003482345437026316,
     "targetPx": 0.0037341128794626693,
-    "checkedThrough": 1797276540000,
+    "checkedThrough": 1797277440000,
     "mark": {
-     "at": "2026-12-14T19:30:00.000Z",
-     "px": 0.003581,
-     "netPct": -22.31,
-     "proceeds": 17.59
+     "at": "2026-12-14T19:45:00.000Z",
+     "px": 0.003584,
+     "netPct": -21.49,
+     "proceeds": 17.77
     }
    },
    "trades": [
@@ -1877,8 +1877,43 @@
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
    "status": "active",
-   "cash": 22.0117,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "xyz:ANT",
+    "side": "long",
+    "decidedAt": "2026-12-14T19:45:23.881Z",
+    "markPxAtDecision": 130.96,
+    "marginUsd": 22.0117,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0047,
+    "fundingPctPerHour": -0.0032839699999999998,
+    "targetNetPct": 13.93,
+    "maxHoldHours": null,
+    "score": 75.2,
+    "entry": {
+     "coin": "xyz:ANT",
+     "markPx": 130.96,
+     "dayVolumeUsd": 412318115,
+     "oiUsd": 569498588,
+     "spreadPct": 0.009,
+     "fundingPctPerHour": -0.0033,
+     "mmrPct": 5,
+     "side": "long",
+     "chg15": 1.72,
+     "chg60": 2.83,
+     "chg4h": 3.55,
+     "surge": 8.31,
+     "typical2hPct": 1.48,
+     "targetMovePct": 1.45,
+     "worstAdverse2hPct": 3.38,
+     "liqDistPct": 5.26,
+     "oiChgPct": null,
+     "score": 75.2,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
