@@ -813,8 +813,8 @@
     "state": {
      "worstNetPct": -41.04268025287367,
      "peakNetPct": 13.59318962611292,
-     "lastPx": 0.003586,
-     "lastAt": 1797258600000,
+     "lastPx": 0.00357,
+     "lastAt": 1797259500000,
      "fundingUsd": 0.19032027173836694,
      "fundedThrough": 1797256800000
     },
@@ -826,12 +826,12 @@
     "liqPx": 0.0034631059594736843,
     "stopPx": 0.003482345437026316,
     "targetPx": 0.003733889545962644,
-    "checkedThrough": 1797258540000,
+    "checkedThrough": 1797259440000,
     "mark": {
-     "at": "2026-12-14T14:30:00.000Z",
-     "px": 0.003586,
-     "netPct": -20.88,
-     "proceeds": 17.91
+     "at": "2026-12-14T14:45:00.000Z",
+     "px": 0.00357,
+     "netPct": -25.25,
+     "proceeds": 16.92
     }
    },
    "trades": [
@@ -2084,65 +2084,8 @@
    "leverage": 10,
    "startedAt": "2026-12-07T19:00:27.768Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "xyz:KORU",
-    "side": "short",
-    "decidedAt": "2026-12-14T10:30:27.631Z",
-    "markPxAtDecision": 6.4014,
-    "marginUsd": 19.2427,
-    "leverage": 10,
-    "mmrPct": 5,
-    "slipPct": 0.0118,
-    "fundingPctPerHour": 0.0027931799999999997,
-    "targetNetPct": 13.93,
-    "maxHoldHours": null,
-    "score": 59.2,
-    "entry": {
-     "coin": "xyz:KORU",
-     "markPx": 6.4014,
-     "dayVolumeUsd": 26014712,
-     "oiUsd": 16427119,
-     "spreadPct": 0.024,
-     "fundingPctPerHour": 0.0028,
-     "mmrPct": 5,
-     "side": "short",
-     "chg15": -1.43,
-     "chg60": -2.05,
-     "chg4h": -2.55,
-     "surge": 1.88,
-     "typical2hPct": 1.59,
-     "targetMovePct": 1.45,
-     "worstAdverse2hPct": 3.05,
-     "liqDistPct": 4.76,
-     "oiChgPct": null,
-     "score": 59.2,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -34.72924403157938,
-     "peakNetPct": 1.5297372410692314,
-     "lastPx": 6.5547,
-     "lastAt": 1797258600000,
-     "fundingUsd": -0.02187127144918006,
-     "fundedThrough": 1797256800000
-    },
-    "fill": {
-     "at": "2026-12-14T10:32:00.000Z",
-     "px": 6.4005446466,
-     "candleT": 1797244320000
-    },
-    "liqPx": 6.705332486914286,
-    "stopPx": 6.674853702882857,
-    "targetPx": 6.308286058197343,
-    "checkedThrough": 1797258540000,
-    "mark": {
-     "at": "2026-12-14T14:30:00.000Z",
-     "px": 6.5547,
-     "netPct": -25,
-     "proceeds": 14.43
-    }
-   },
+   "cash": 10.6164,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -2243,6 +2186,31 @@
      "targetHit": false,
      "score": 77.5,
      "newBankroll": 19.2427
+    },
+    {
+     "n": 5,
+     "coin": "xyz:KORU",
+     "side": "short",
+     "decidedAt": "2026-12-14T10:30:27.631Z",
+     "fillAt": "2026-12-14T10:32:00.000Z",
+     "exitAt": "2026-12-14T14:33:30.000Z",
+     "holdHours": 4.03,
+     "reason": "stop-loss before liquidation",
+     "entryPx": 6.4005446466,
+     "exitPx": 6.68231618932268,
+     "liqPx": 6.705332486914286,
+     "stopPx": 6.674853702882857,
+     "marginUsd": 19.2427,
+     "notionalUsd": 192.43,
+     "feesUsd": 0.177,
+     "fundingUsd": -0.0219,
+     "netUsd": -8.6263,
+     "netPct": -44.83,
+     "peakNetPct": 1.53,
+     "worstNetPct": -43.66,
+     "targetHit": false,
+     "score": 59.2,
+     "newBankroll": 10.6164
     }
    ],
    "day": {
