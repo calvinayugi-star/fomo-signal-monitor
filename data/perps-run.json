@@ -53,8 +53,8 @@
     "state": {
      "worstNetPct": -27.631136906855364,
      "peakNetPct": 13.432514448754832,
-     "lastPx": 0.003488,
-     "lastAt": 1797352200000,
+     "lastPx": 0.003482,
+     "lastAt": 1797353100000,
      "fundingUsd": -0.027732835804120455,
      "fundedThrough": 1797350400000
     },
@@ -66,12 +66,12 @@
     "liqPx": 0.0033418428953684216,
     "stopPx": 0.0033604086892315794,
     "targetPx": 0.0035785718157352805,
-    "checkedThrough": 1797352140000,
+    "checkedThrough": 1797353040000,
     "mark": {
-     "at": "2026-12-15T16:30:00.000Z",
-     "px": 0.003488,
-     "netPct": -12.18,
-     "proceeds": 44.92
+     "at": "2026-12-15T16:45:00.000Z",
+     "px": 0.003482,
+     "netPct": -13.88,
+     "proceeds": 44.05
     }
    },
    "trades": [
@@ -900,8 +900,8 @@
     "state": {
      "worstNetPct": -29.599002933517426,
      "peakNetPct": 6.188878576701418,
-     "lastPx": 61.475,
-     "lastAt": 1797352200000,
+     "lastPx": 61.443,
+     "lastAt": 1797353100000,
      "fundingUsd": 0.00307270574854214,
      "fundedThrough": 1797350400000
     },
@@ -913,12 +913,12 @@
     "liqPx": 59.11998012000001,
     "stopPx": 59.448424454000005,
     "targetPx": 63.69324020578787,
-    "checkedThrough": 1797352140000,
+    "checkedThrough": 1797353040000,
     "mark": {
-     "at": "2026-12-15T16:30:00.000Z",
-     "px": 61.475,
-     "netPct": -15.97,
-     "proceeds": 5.21
+     "at": "2026-12-15T16:45:00.000Z",
+     "px": 61.443,
+     "netPct": -16.48,
+     "proceeds": 5.18
     }
    },
    "trades": [
@@ -2521,8 +2521,43 @@
    "leverage": 10,
    "startedAt": "2026-12-07T19:00:27.768Z",
    "status": "active",
-   "cash": 6.9746,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "xyz:MSTR",
+    "side": "short",
+    "decidedAt": "2026-12-15T16:45:29.660Z",
+    "markPxAtDecision": 57.03,
+    "marginUsd": 6.9746,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0123,
+    "fundingPctPerHour": 0.000625,
+    "targetNetPct": 20,
+    "maxHoldHours": null,
+    "score": 59.7,
+    "entry": {
+     "coin": "xyz:MSTR",
+     "markPx": 57.03,
+     "dayVolumeUsd": 16362932,
+     "oiUsd": 23693361,
+     "spreadPct": 0.025,
+     "fundingPctPerHour": 0.0006,
+     "mmrPct": 5,
+     "side": "short",
+     "chg15": -0.75,
+     "chg60": -0.51,
+     "chg4h": -3.48,
+     "surge": 8.22,
+     "typical2hPct": 2.24,
+     "targetMovePct": 2.06,
+     "worstAdverse2hPct": 3.53,
+     "liqDistPct": 4.76,
+     "oiChgPct": null,
+     "score": 59.7,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
