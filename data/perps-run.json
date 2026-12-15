@@ -595,9 +595,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-14",
-    "startBankroll": 81.65,
-    "goalMetAt": "2026-12-14T10:00:30.942Z"
+    "date": "2026-12-15",
+    "startBankroll": 93.03
    },
    "days": [
     {
@@ -757,6 +756,12 @@
      "startBankroll": 94.56,
      "goalMetAt": "2026-12-13T05:30:23.232Z",
      "endBankroll": 81.65
+    },
+    {
+     "date": "2026-12-14",
+     "startBankroll": 81.65,
+     "goalMetAt": "2026-12-14T10:00:30.942Z",
+     "endBankroll": 93.03
     }
    ]
   },
@@ -2025,9 +2030,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-14",
-    "startBankroll": 22.01,
-    "goalMetAt": "2026-12-15T01:00:26.508Z"
+    "date": "2026-12-15",
+    "startBankroll": 12.74
    },
    "days": [
     {
@@ -2066,6 +2070,12 @@
      "startBankroll": 20.58,
      "goalMetAt": "2026-12-13T05:15:18.786Z",
      "endBankroll": 22.01
+    },
+    {
+     "date": "2026-12-14",
+     "startBankroll": 22.01,
+     "goalMetAt": "2026-12-15T01:00:26.508Z",
+     "endBankroll": 12.74
     }
    ]
   },
@@ -2233,8 +2243,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-14",
-    "startBankroll": 19.24
+    "date": "2026-12-15",
+    "startBankroll": 10.62
    },
    "days": [
     {
@@ -2272,6 +2282,11 @@
      "date": "2026-12-13",
      "startBankroll": 22.86,
      "endBankroll": 19.24
+    },
+    {
+     "date": "2026-12-14",
+     "startBankroll": 19.24,
+     "endBankroll": 10.62
     }
    ]
   },
