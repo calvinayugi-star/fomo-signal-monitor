@@ -53,8 +53,8 @@
     "state": {
      "worstNetPct": -21.711760782336416,
      "peakNetPct": -1.0419159479355051,
-     "lastPx": 0.003484,
-     "lastAt": 1797335100000,
+     "lastPx": 0.003498,
+     "lastAt": 1797336000000,
      "fundingUsd": -0.007866781161813325,
      "fundedThrough": 1797332400000
     },
@@ -66,12 +66,12 @@
     "liqPx": 0.0033418428953684216,
     "stopPx": 0.0033604086892315794,
     "targetPx": 0.0035787088472120023,
-    "checkedThrough": 1797335040000,
+    "checkedThrough": 1797335940000,
     "mark": {
-     "at": "2026-12-15T11:45:00.000Z",
-     "px": 0.003484,
-     "netPct": -13.35,
-     "proceeds": 44.32
+     "at": "2026-12-15T12:00:00.000Z",
+     "px": 0.003498,
+     "netPct": -9.38,
+     "proceeds": 46.35
     }
    },
    "trades": [
@@ -862,65 +862,8 @@
    "leverage": 10,
    "startedAt": "2026-11-17T02:15:24.597Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "ENA",
-    "side": "short",
-    "decidedAt": "2026-12-15T06:30:23.966Z",
-    "markPxAtDecision": 0.099968,
-    "marginUsd": 11.2564,
-    "leverage": 10,
-    "mmrPct": 5,
-    "slipPct": 0.0075,
-    "fundingPctPerHour": -0.00028466,
-    "targetNetPct": 20,
-    "maxHoldHours": null,
-    "score": 58.8,
-    "entry": {
-     "coin": "ENA",
-     "markPx": 0.099968,
-     "dayVolumeUsd": 10129378,
-     "oiUsd": 33296628,
-     "spreadPct": 0.015,
-     "fundingPctPerHour": -0.0003,
-     "mmrPct": 5,
-     "side": "short",
-     "chg15": -0.79,
-     "chg60": -1.02,
-     "chg4h": 0.03,
-     "surge": 8.04,
-     "typical2hPct": 2.13,
-     "targetMovePct": 2.06,
-     "worstAdverse2hPct": 2.93,
-     "liqDistPct": 4.76,
-     "oiChgPct": null,
-     "score": 58.8,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -43.32203619279839,
-     "peakNetPct": 6.7162316048337996,
-     "lastPx": 0.10411,
-     "lastAt": 1797335100000,
-     "fundingUsd": 0.0016163146241008764,
-     "fundedThrough": 1797332400000
-    },
-    "fill": {
-     "at": "2026-12-15T06:32:00.000Z",
-     "px": 0.099991500075,
-     "candleT": 1797316320000
-    },
-    "liqPx": 0.10475300007857144,
-    "stopPx": 0.1042768500782143,
-    "targetPx": 0.09793054853099899,
-    "checkedThrough": 1797335040000,
-    "mark": {
-     "at": "2026-12-15T11:45:00.000Z",
-     "px": 0.10411,
-     "netPct": -42.2,
-     "proceeds": 6.51
-    }
-   },
+   "cash": 6.2009,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -1971,6 +1914,31 @@
      "targetHit": false,
      "score": 66,
      "newBankroll": 11.2564
+    },
+    {
+     "n": 43,
+     "coin": "ENA",
+     "side": "short",
+     "decidedAt": "2026-12-15T06:30:23.966Z",
+     "fillAt": "2026-12-15T06:32:00.000Z",
+     "exitAt": "2026-12-15T11:45:30.000Z",
+     "holdHours": 5.22,
+     "reason": "stop-loss before liquidation",
+     "entryPx": 0.099991500075,
+     "exitPx": 0.10438894769204837,
+     "liqPx": 0.10475300007857144,
+     "stopPx": 0.1042768500782143,
+     "marginUsd": 11.2564,
+     "notionalUsd": 112.56,
+     "feesUsd": 0.1035,
+     "fundingUsd": 0.0016,
+     "netUsd": -5.0555,
+     "netPct": -44.91,
+     "peakNetPct": 6.72,
+     "worstNetPct": -43.79,
+     "targetHit": false,
+     "score": 58.8,
+     "newBankroll": 6.2009
     }
    ]
   },
@@ -2027,8 +1995,8 @@
     "state": {
      "worstNetPct": -5.54964913921464,
      "peakNetPct": 12.545083321551298,
-     "lastPx": 122.25,
-     "lastAt": 1797335100000,
+     "lastPx": 122.08,
+     "lastAt": 1797336000000,
      "fundingUsd": 0.004006091199799443,
      "fundedThrough": 1797332400000
     },
@@ -2040,12 +2008,12 @@
     "liqPx": 115.61465168526315,
     "stopPx": 116.25695530573684,
     "targetPx": 123.8150005294376,
-    "checkedThrough": 1797335040000,
+    "checkedThrough": 1797335940000,
     "mark": {
-     "at": "2026-12-15T11:45:00.000Z",
-     "px": 122.25,
-     "netPct": 0.74,
-     "proceeds": 12.83
+     "at": "2026-12-15T12:00:00.000Z",
+     "px": 122.08,
+     "netPct": -0.65,
+     "proceeds": 12.65
     }
    },
    "trades": [
