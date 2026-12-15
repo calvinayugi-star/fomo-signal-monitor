@@ -1845,63 +1845,8 @@
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "xyz:SKHX",
-    "side": "short",
-    "decidedAt": "2026-12-15T00:15:34.720Z",
-    "markPxAtDecision": 879.03,
-    "marginUsd": 11.1795,
-    "leverage": 10,
-    "mmrPct": 5,
-    "slipPct": 0.0006,
-    "fundingPctPerHour": 0.01029841,
-    "targetNetPct": 13.93,
-    "maxHoldHours": null,
-    "score": 70.5,
-    "entry": {
-     "coin": "xyz:SKHX",
-     "markPx": 879.03,
-     "dayVolumeUsd": 185544580,
-     "oiUsd": 161025937,
-     "spreadPct": 0.001,
-     "fundingPctPerHour": 0.0103,
-     "mmrPct": 5,
-     "side": "short",
-     "chg15": -1.9,
-     "chg60": -1.14,
-     "chg4h": -2.96,
-     "surge": 6.53,
-     "typical2hPct": 1.74,
-     "targetMovePct": 1.45,
-     "worstAdverse2hPct": 3.8,
-     "liqDistPct": 4.76,
-     "oiChgPct": null,
-     "score": 70.5,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -7.225485791630032,
-     "peakNetPct": 7.595747849593365,
-     "lastPx": 875.54,
-     "lastAt": 1797295500000
-    },
-    "fill": {
-     "at": "2026-12-15T00:17:00.000Z",
-     "px": 880.21471868,
-     "candleT": 1797293820000
-    },
-    "liqPx": 922.1297052838096,
-    "stopPx": 917.9382066234286,
-    "targetPx": 867.4271169578379,
-    "checkedThrough": 1797295440000,
-    "mark": {
-     "at": "2026-12-15T00:45:00.000Z",
-     "px": 875.54,
-     "netPct": 4.41,
-     "proceeds": 11.67
-    }
-   },
+   "cash": 12.7368,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -2052,11 +1997,37 @@
      "targetHit": false,
      "score": 75.2,
      "newBankroll": 11.1795
+    },
+    {
+     "n": 7,
+     "coin": "xyz:SKHX",
+     "side": "short",
+     "decidedAt": "2026-12-15T00:15:34.720Z",
+     "fillAt": "2026-12-15T00:17:00.000Z",
+     "exitAt": "2026-12-15T00:51:30.000Z",
+     "holdHours": 0.57,
+     "reason": "+13.93% target",
+     "entryPx": 880.21471868,
+     "exitPx": 867.4271169578379,
+     "liqPx": 922.1297052838096,
+     "stopPx": 917.9382066234286,
+     "marginUsd": 11.1795,
+     "notionalUsd": 111.8,
+     "feesUsd": 0.0668,
+     "fundingUsd": 0,
+     "netUsd": 1.5573,
+     "netPct": 13.93,
+     "peakNetPct": 12.49,
+     "worstNetPct": -7.23,
+     "targetHit": true,
+     "score": 70.5,
+     "newBankroll": 12.7368
     }
    ],
    "day": {
     "date": "2026-12-14",
-    "startBankroll": 22.01
+    "startBankroll": 22.01,
+    "goalMetAt": "2026-12-15T01:00:26.508Z"
    },
    "days": [
     {
