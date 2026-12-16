@@ -54,7 +54,7 @@
      "worstNetPct": -32.432905617082035,
      "peakNetPct": 13.432514448754832,
      "lastPx": 0.00354,
-     "lastAt": 1797398100000,
+     "lastAt": 1797399000000,
      "fundingUsd": -0.07889745737249738,
      "fundedThrough": 1797397200000
     },
@@ -65,10 +65,10 @@
     },
     "liqPx": 0.0033418428953684216,
     "stopPx": 0.0033604086892315794,
-    "targetPx": 0.0035782462674630398,
-    "checkedThrough": 1797398040000,
+    "targetPx": 0.003578218893941011,
+    "checkedThrough": 1797398940000,
     "mark": {
-     "at": "2026-12-16T05:15:00.000Z",
+     "at": "2026-12-16T05:30:00.000Z",
      "px": 0.00354,
      "netPct": 2.65,
      "proceeds": 52.5
@@ -904,9 +904,9 @@
     },
     "state": {
      "worstNetPct": -27.68328770897278,
-     "peakNetPct": 0.5498865927097781,
-     "lastPx": 42.485,
-     "lastAt": 1797398100000,
+     "peakNetPct": 0.9874481455375332,
+     "lastPx": 42.641,
+     "lastAt": 1797399000000,
      "fundingUsd": 0.0006550478934555339,
      "fundedThrough": 1797397200000
     },
@@ -917,13 +917,13 @@
     },
     "liqPx": 40.57520269926316,
     "stopPx": 40.80062049203684,
-    "targetPx": 43.71229175412226,
-    "checkedThrough": 1797398040000,
+    "targetPx": 43.71254275147807,
+    "checkedThrough": 1797398940000,
     "mark": {
-     "at": "2026-12-16T05:15:00.000Z",
-     "px": 42.485,
-     "netPct": -9.1,
-     "proceeds": 3.43
+     "at": "2026-12-16T05:30:00.000Z",
+     "px": 42.641,
+     "netPct": -5.46,
+     "proceeds": 3.56
     }
    },
    "trades": [
@@ -2069,63 +2069,8 @@
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "xyz:KIOXIA",
-    "side": "long",
-    "decidedAt": "2026-12-16T05:00:38.534Z",
-    "markPxAtDecision": 54.534,
-    "marginUsd": 14.511,
-    "leverage": 10,
-    "mmrPct": 5,
-    "slipPct": 0.0422,
-    "fundingPctPerHour": 0.00047234,
-    "targetNetPct": 13.93,
-    "maxHoldHours": null,
-    "score": 71.1,
-    "entry": {
-     "coin": "xyz:KIOXIA",
-     "markPx": 54.534,
-     "dayVolumeUsd": 9543754,
-     "oiUsd": 5206813,
-     "spreadPct": 0.084,
-     "fundingPctPerHour": 0.0005,
-     "mmrPct": 5,
-     "side": "long",
-     "chg15": 1.8,
-     "chg60": 2.16,
-     "chg4h": 6.13,
-     "surge": 3,
-     "typical2hPct": 1.62,
-     "targetMovePct": 1.45,
-     "worstAdverse2hPct": 3.45,
-     "liqDistPct": 5.26,
-     "oiChgPct": null,
-     "score": 71.1,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -2.514259781846799,
-     "peakNetPct": 11.265176150121704,
-     "lastPx": 55.139,
-     "lastAt": 1797398100000
-    },
-    "fill": {
-     "at": "2026-12-16T05:02:00.000Z",
-     "px": 54.476979588,
-     "candleT": 1797397320000
-    },
-    "liqPx": 51.609770136,
-    "stopPx": 51.896491081200004,
-    "targetPx": 55.268648851803206,
-    "checkedThrough": 1797398040000,
-    "mark": {
-     "at": "2026-12-16T05:15:00.000Z",
-     "px": 55.139,
-     "netPct": 10.82,
-     "proceeds": 16.08
-    }
-   },
+   "cash": 16.5324,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -2326,11 +2271,37 @@
      "targetHit": true,
      "score": 50.7,
      "newBankroll": 14.511
+    },
+    {
+     "n": 9,
+     "coin": "xyz:KIOXIA",
+     "side": "long",
+     "decidedAt": "2026-12-16T05:00:38.534Z",
+     "fillAt": "2026-12-16T05:02:00.000Z",
+     "exitAt": "2026-12-16T05:17:30.000Z",
+     "holdHours": 0.26,
+     "reason": "+13.93% target",
+     "entryPx": 54.476979588,
+     "exitPx": 55.268648851803206,
+     "liqPx": 51.609770136,
+     "stopPx": 51.896491081200004,
+     "marginUsd": 14.511,
+     "notionalUsd": 145.11,
+     "feesUsd": 0.0874,
+     "fundingUsd": 0,
+     "netUsd": 2.0214,
+     "netPct": 13.93,
+     "peakNetPct": 12.92,
+     "worstNetPct": -2.51,
+     "targetHit": true,
+     "score": 71.1,
+     "newBankroll": 16.5324
     }
    ],
    "day": {
     "date": "2026-12-16",
-    "startBankroll": 14.51
+    "startBankroll": 14.51,
+    "goalMetAt": "2026-12-16T05:30:24.390Z"
    },
    "days": [
     {
