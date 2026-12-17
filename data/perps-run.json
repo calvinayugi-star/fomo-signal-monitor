@@ -930,10 +930,10 @@
     "state": {
      "worstNetPct": -42.405164728180935,
      "peakNetPct": -0.7240855136107804,
-     "lastPx": 0.80104,
-     "lastAt": 1797537600000,
-     "fundingUsd": 0.0028998498551767865,
-     "fundedThrough": 1797534000000
+     "lastPx": 0.80078,
+     "lastAt": 1797538500000,
+     "fundingUsd": 0.00347365938237179,
+     "fundedThrough": 1797537600000
     },
     "fill": {
      "at": "2026-12-17T14:17:00.000Z",
@@ -943,12 +943,12 @@
     "liqPx": 0.784491408151579,
     "stopPx": 0.7888496937524212,
     "targetPx": 0.8451857632265561,
-    "checkedThrough": 1797537540000,
+    "checkedThrough": 1797538440000,
     "mark": {
-     "at": "2026-12-17T20:00:00.000Z",
-     "px": 0.80104,
-     "netPct": -34.01,
-     "proceeds": 3.13
+     "at": "2026-12-17T20:15:00.000Z",
+     "px": 0.80078,
+     "netPct": -34.33,
+     "proceeds": 3.12
     }
    },
    "trades": [
@@ -2244,65 +2244,8 @@
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "xyz:SKHY",
-    "side": "short",
-    "decidedAt": "2026-12-17T13:45:29.849Z",
-    "markPxAtDecision": 129.74,
-    "marginUsd": 16.5324,
-    "leverage": 10,
-    "mmrPct": 5,
-    "slipPct": 0.0077,
-    "fundingPctPerHour": -0.00118873,
-    "targetNetPct": 13.93,
-    "maxHoldHours": null,
-    "score": 61.5,
-    "entry": {
-     "coin": "xyz:SKHY",
-     "markPx": 129.74,
-     "dayVolumeUsd": 60344028,
-     "oiUsd": 68853973,
-     "spreadPct": 0.015,
-     "fundingPctPerHour": -0.0012,
-     "mmrPct": 5,
-     "side": "short",
-     "chg15": -0.73,
-     "chg60": -1.46,
-     "chg4h": -0.4,
-     "surge": 4.58,
-     "typical2hPct": 1.6,
-     "targetMovePct": 1.45,
-     "worstAdverse2hPct": 3.23,
-     "liqDistPct": 4.76,
-     "oiChgPct": null,
-     "score": 61.5,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -43.73171864421894,
-     "peakNetPct": 1.1036980834930967,
-     "lastPx": 135.25,
-     "lastAt": 1797537600000,
-     "fundingUsd": 0.012122005027668342,
-     "fundedThrough": 1797534000000
-    },
-    "fill": {
-     "at": "2026-12-17T13:47:00.000Z",
-     "px": 129.82000309,
-     "candleT": 1797515220000
-    },
-    "liqPx": 136.00190799904763,
-    "stopPx": 135.38371750814287,
-    "targetPx": 127.92448401748817,
-    "checkedThrough": 1797537540000,
-    "mark": {
-     "at": "2026-12-17T20:00:00.000Z",
-     "px": 135.25,
-     "netPct": -42.9,
-     "proceeds": 9.44
-    }
-   },
+   "cash": 9.0952,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -2528,6 +2471,31 @@
      "targetHit": true,
      "score": 71.1,
      "newBankroll": 16.5324
+    },
+    {
+     "n": 10,
+     "coin": "xyz:SKHY",
+     "side": "short",
+     "decidedAt": "2026-12-17T13:45:29.849Z",
+     "fillAt": "2026-12-17T13:47:00.000Z",
+     "exitAt": "2026-12-17T20:03:30.000Z",
+     "holdHours": 6.28,
+     "reason": "stop-loss before liquidation",
+     "entryPx": 129.82000309,
+     "exitPx": 135.52952577189913,
+     "liqPx": 136.00190799904763,
+     "stopPx": 135.38371750814287,
+     "marginUsd": 16.5324,
+     "notionalUsd": 165.32,
+     "feesUsd": 0.1521,
+     "fundingUsd": 0.0142,
+     "netUsd": -7.4372,
+     "netPct": -44.99,
+     "peakNetPct": 1.1,
+     "worstNetPct": -43.86,
+     "targetHit": false,
+     "score": 61.5,
+     "newBankroll": 9.0952
     }
    ],
    "day": {
@@ -2644,11 +2612,11 @@
     },
     "state": {
      "worstNetPct": -13.63020230500597,
-     "peakNetPct": 2.740232330421123,
-     "lastPx": 44.465,
-     "lastAt": 1797537600000,
-     "fundingUsd": 0.0018711811001986547,
-     "fundedThrough": 1797534000000
+     "peakNetPct": 7.4917601405994,
+     "lastPx": 44.647,
+     "lastAt": 1797538500000,
+     "fundingUsd": 0.0037523868380560437,
+     "fundedThrough": 1797537600000
     },
     "fill": {
      "at": "2026-12-17T18:32:00.000Z",
@@ -2658,12 +2626,12 @@
     "liqPx": 41.995217826,
     "stopPx": 42.22852459170001,
     "targetPx": 45.24186168788054,
-    "checkedThrough": 1797537540000,
+    "checkedThrough": 1797538440000,
     "mark": {
-     "at": "2026-12-17T20:00:00.000Z",
-     "px": 44.465,
-     "netPct": 2.15,
-     "proceeds": 30.64
+     "at": "2026-12-17T20:15:00.000Z",
+     "px": 44.647,
+     "netPct": 6.24,
+     "proceeds": 31.87
     }
    },
    "trades": [
