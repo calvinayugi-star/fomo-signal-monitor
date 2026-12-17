@@ -51,10 +51,10 @@
      "reason": null
     },
     "state": {
-     "worstNetPct": -28.4356677952003,
+     "worstNetPct": -30.795276102361097,
      "peakNetPct": 1.0591528304919455,
-     "lastPx": 40.893,
-     "lastAt": 1797507900000,
+     "lastPx": 40.943,
+     "lastAt": 1797508800000,
      "fundingUsd": -0.044047875516660784,
      "fundedThrough": 1797505200000
     },
@@ -66,12 +66,12 @@
     "liqPx": 41.75290638828572,
     "stopPx": 41.56312045015715,
     "targetPx": 39.27905221070773,
-    "checkedThrough": 1797507840000,
+    "checkedThrough": 1797508740000,
     "mark": {
-     "at": "2026-12-17T11:45:00.000Z",
-     "px": 40.893,
-     "netPct": -26.93,
-     "proceeds": 42.58
+     "at": "2026-12-17T12:00:00.000Z",
+     "px": 40.943,
+     "netPct": -28.18,
+     "proceeds": 41.85
     }
    },
    "trades": [
@@ -898,65 +898,8 @@
    "leverage": 10,
    "startedAt": "2026-11-17T02:15:24.597Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "kPEPE",
-    "side": "long",
-    "decidedAt": "2026-12-17T03:45:20.248Z",
-    "markPxAtDecision": 0.003801,
-    "marginUsd": 3.9545,
-    "leverage": 10,
-    "mmrPct": 5,
-    "slipPct": 0.0263,
-    "fundingPctPerHour": 0.00125,
-    "targetNetPct": 20,
-    "maxHoldHours": null,
-    "score": 70,
-    "entry": {
-     "coin": "kPEPE",
-     "markPx": 0.003801,
-     "dayVolumeUsd": 6814079,
-     "oiUsd": 13963021,
-     "spreadPct": 0.053,
-     "fundingPctPerHour": 0.0013,
-     "mmrPct": 5,
-     "side": "long",
-     "chg15": 1.36,
-     "chg60": 1.74,
-     "chg4h": 4.45,
-     "surge": 4.8,
-     "typical2hPct": 2.46,
-     "targetMovePct": 2.06,
-     "worstAdverse2hPct": 2.88,
-     "liqDistPct": 5.26,
-     "oiChgPct": null,
-     "score": 70,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -26.90004337397221,
-     "peakNetPct": 19.173384432270772,
-     "lastPx": 0.003772,
-     "lastAt": 1797507900000,
-     "fundingUsd": 0.003944960143516128,
-     "fundedThrough": 1797505200000
-    },
-    "fill": {
-     "at": "2026-12-17T03:47:00.000Z",
-     "px": 0.0037799938769999993,
-     "candleT": 1797479220000
-    },
-    "liqPx": 0.003581046830842105,
-    "stopPx": 0.0036009415354578945,
-    "targetPx": 0.0038582505768711803,
-    "checkedThrough": 1797507840000,
-    "mark": {
-     "at": "2026-12-17T11:45:00.000Z",
-     "px": 0.003772,
-     "netPct": -3.38,
-     "proceeds": 3.82
-    }
-   },
+   "cash": 4.7454,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -2207,6 +2150,31 @@
      "targetHit": true,
      "score": 68.1,
      "newBankroll": 3.9545
+    },
+    {
+     "n": 51,
+     "coin": "kPEPE",
+     "side": "long",
+     "decidedAt": "2026-12-17T03:45:20.248Z",
+     "fillAt": "2026-12-17T03:47:00.000Z",
+     "exitAt": "2026-12-17T11:52:30.000Z",
+     "holdHours": 8.09,
+     "reason": "+20% target",
+     "entryPx": 0.0037799938769999993,
+     "exitPx": 0.0038582505768711803,
+     "liqPx": 0.003581046830842105,
+     "stopPx": 0.0036009415354578945,
+     "marginUsd": 3.9545,
+     "notionalUsd": 39.55,
+     "feesUsd": 0.0238,
+     "fundingUsd": 0.0039,
+     "netUsd": 0.7909,
+     "netPct": 20,
+     "peakNetPct": 19.17,
+     "worstNetPct": -26.9,
+     "targetHit": true,
+     "score": 70,
+     "newBankroll": 4.7454
     }
    ]
   },
@@ -2612,10 +2580,10 @@
      "reason": null
     },
     "state": {
-     "worstNetPct": -7.146669728302528,
+     "worstNetPct": -7.750430957690326,
      "peakNetPct": 0.4235672247908774,
-     "lastPx": 42.775,
-     "lastAt": 1797507900000
+     "lastPx": 42.964,
+     "lastAt": 1797508800000
     },
     "fill": {
      "at": "2026-12-17T11:17:00.000Z",
@@ -2625,12 +2593,12 @@
     "liqPx": 40.77852889263158,
     "stopPx": 41.00507627536842,
     "targetPx": 43.6695259079998,
-    "checkedThrough": 1797507840000,
+    "checkedThrough": 1797508740000,
     "mark": {
-     "at": "2026-12-17T11:45:00.000Z",
-     "px": 42.775,
-     "netPct": -7.24,
-     "proceeds": 12.78
+     "at": "2026-12-17T12:00:00.000Z",
+     "px": 42.964,
+     "netPct": -2.85,
+     "proceeds": 13.39
     }
    },
    "trades": [
