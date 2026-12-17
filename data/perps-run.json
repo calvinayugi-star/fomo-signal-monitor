@@ -645,9 +645,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-16",
-    "startBankroll": 49.02,
-    "goalMetAt": "2026-12-16T08:45:22.034Z"
+    "date": "2026-12-17",
+    "startBankroll": 58.27
    },
    "days": [
     {
@@ -818,6 +817,12 @@
      "date": "2026-12-15",
      "startBankroll": 93.03,
      "endBankroll": 49.02
+    },
+    {
+     "date": "2026-12-16",
+     "startBankroll": 49.02,
+     "goalMetAt": "2026-12-16T08:45:22.034Z",
+     "endBankroll": 58.27
     }
    ]
   },
@@ -873,9 +878,9 @@
     },
     "state": {
      "worstNetPct": -7.521685264531193,
-     "peakNetPct": 7.815350161042329,
-     "lastPx": 0.003809,
-     "lastAt": 1797482700000,
+     "peakNetPct": 10.988529904264285,
+     "lastPx": 0.003787,
+     "lastAt": 1797483600000,
      "fundingUsd": 0.000494836383566978,
      "fundedThrough": 1797480000000
     },
@@ -887,12 +892,12 @@
     "liqPx": 0.003581046830842105,
     "stopPx": 0.0036009415354578945,
     "targetPx": 0.003857920739895634,
-    "checkedThrough": 1797482640000,
+    "checkedThrough": 1797483540000,
     "mark": {
-     "at": "2026-12-17T04:45:00.000Z",
-     "px": 0.003809,
-     "netPct": 6.49,
-     "proceeds": 4.21
+     "at": "2026-12-17T05:00:00.000Z",
+     "px": 0.003787,
+     "netPct": 0.68,
+     "proceeds": 3.98
     }
    },
    "trades": [
@@ -2393,9 +2398,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-16",
-    "startBankroll": 14.51,
-    "goalMetAt": "2026-12-16T05:30:24.390Z"
+    "date": "2026-12-17",
+    "startBankroll": 16.53
    },
    "days": [
     {
@@ -2446,6 +2450,12 @@
      "startBankroll": 12.74,
      "goalMetAt": "2026-12-15T14:45:22.388Z",
      "endBankroll": 14.51
+    },
+    {
+     "date": "2026-12-16",
+     "startBankroll": 14.51,
+     "goalMetAt": "2026-12-16T05:30:24.390Z",
+     "endBankroll": 16.53
     }
    ]
   },
@@ -2689,9 +2699,8 @@
     }
    ],
    "day": {
-    "date": "2026-12-16",
-    "startBankroll": 12.1,
-    "goalMetAt": "2026-12-16T14:45:33.789Z"
+    "date": "2026-12-17",
+    "startBankroll": 13.78
    },
    "days": [
     {
@@ -2740,6 +2749,12 @@
      "startBankroll": 10.62,
      "goalMetAt": "2026-12-15T15:15:22.683Z",
      "endBankroll": 12.1
+    },
+    {
+     "date": "2026-12-16",
+     "startBankroll": 12.1,
+     "goalMetAt": "2026-12-16T14:45:33.789Z",
+     "endBankroll": 13.78
     }
    ]
   },
