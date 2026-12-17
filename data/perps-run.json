@@ -930,8 +930,8 @@
     "state": {
      "worstNetPct": -42.405164728180935,
      "peakNetPct": -0.7240855136107804,
-     "lastPx": 0.80267,
-     "lastAt": 1797540300000,
+     "lastPx": 0.80312,
+     "lastAt": 1797541200000,
      "fundingUsd": 0.00347365938237179,
      "fundedThrough": 1797537600000
     },
@@ -943,12 +943,12 @@
     "liqPx": 0.784491408151579,
     "stopPx": 0.7888496937524212,
     "targetPx": 0.8451957777287313,
-    "checkedThrough": 1797540240000,
+    "checkedThrough": 1797541140000,
     "mark": {
-     "at": "2026-12-17T20:45:00.000Z",
-     "px": 0.80267,
-     "netPct": -32.05,
-     "proceeds": 3.22
+     "at": "2026-12-17T21:00:00.000Z",
+     "px": 0.80312,
+     "netPct": -31.51,
+     "proceeds": 3.25
     }
    },
    "trades": [
@@ -2575,65 +2575,8 @@
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
    "status": "active",
-   "cash": 0,
-   "position": {
-    "coin": "xyz:SOXL",
-    "side": "long",
-    "decidedAt": "2026-12-17T18:30:26.385Z",
-    "markPxAtDecision": 44.358,
-    "marginUsd": 30,
-    "leverage": 10,
-    "mmrPct": 5,
-    "slipPct": 0.0029,
-    "fundingPctPerHour": 0.000625,
-    "targetNetPct": 20,
-    "maxHoldHours": null,
-    "score": 60.4,
-    "entry": {
-     "coin": "xyz:SOXL",
-     "markPx": 44.358,
-     "dayVolumeUsd": 262521853,
-     "oiUsd": 50708846,
-     "spreadPct": 0.006,
-     "fundingPctPerHour": 0.0006,
-     "mmrPct": 5,
-     "side": "long",
-     "chg15": 0.76,
-     "chg60": 2.13,
-     "chg4h": 11,
-     "surge": 2.27,
-     "typical2hPct": 3.34,
-     "targetMovePct": 2.06,
-     "worstAdverse2hPct": 3.25,
-     "liqDistPct": 5.26,
-     "oiChgPct": null,
-     "score": 60.4,
-     "reason": null
-    },
-    "state": {
-     "worstNetPct": -13.63020230500597,
-     "peakNetPct": 9.29566478362149,
-     "lastPx": 44.419,
-     "lastAt": 1797540300000,
-     "fundingUsd": 0.0037523868380560437,
-     "fundedThrough": 1797537600000
-    },
-    "fill": {
-     "at": "2026-12-17T18:32:00.000Z",
-     "px": 44.328285483,
-     "candleT": 1797532320000
-    },
-    "liqPx": 41.995217826,
-    "stopPx": 42.22852459170001,
-    "targetPx": 45.2421396983321,
-    "checkedThrough": 1797540240000,
-    "mark": {
-     "at": "2026-12-17T20:45:00.000Z",
-     "px": 44.419,
-     "netPct": 1.1,
-     "proceeds": 30.33
-    }
-   },
+   "cash": 36,
+   "position": null,
    "trades": [
     {
      "n": 1,
@@ -2659,6 +2602,31 @@
      "targetHit": true,
      "score": 59.3,
      "newBankroll": 30
+    },
+    {
+     "n": 2,
+     "coin": "xyz:SOXL",
+     "side": "long",
+     "decidedAt": "2026-12-17T18:30:26.385Z",
+     "fillAt": "2026-12-17T18:32:00.000Z",
+     "exitAt": "2026-12-17T20:55:30.000Z",
+     "holdHours": 2.39,
+     "reason": "+20% target",
+     "entryPx": 44.328285483,
+     "exitPx": 45.2421396983321,
+     "liqPx": 41.995217826,
+     "stopPx": 42.22852459170001,
+     "marginUsd": 30,
+     "notionalUsd": 300,
+     "feesUsd": 0.1809,
+     "fundingUsd": 0.0038,
+     "netUsd": 6,
+     "netPct": 20,
+     "peakNetPct": 9.3,
+     "worstNetPct": -13.63,
+     "targetHit": true,
+     "score": 60.4,
+     "newBankroll": 36
     }
    ]
   },
