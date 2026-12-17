@@ -871,7 +871,27 @@
      "score": 68.1,
      "reason": null
     },
-    "state": {}
+    "state": {
+     "worstNetPct": -2.9275903892833695,
+     "peakNetPct": 2.4465588899766733,
+     "lastPx": 64.924,
+     "lastAt": 1797469200000
+    },
+    "fill": {
+     "at": "2026-12-17T00:47:00.000Z",
+     "px": 64.72529546999999,
+     "candleT": 1797468420000
+    },
+    "liqPx": 61.31870097157894,
+    "stopPx": 61.65936042142105,
+    "targetPx": 66.05883658784967,
+    "checkedThrough": 1797469140000,
+    "mark": {
+     "at": "2026-12-17T01:00:00.000Z",
+     "px": 64.924,
+     "netPct": 1.98,
+     "proceeds": 3.36
+    }
    },
    "trades": [
     {
@@ -2417,8 +2437,43 @@
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
    "status": "active",
-   "cash": 25,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "xyz:KIOXIA",
+    "side": "long",
+    "decidedAt": "2026-12-17T01:00:28.636Z",
+    "markPxAtDecision": 58.051,
+    "marginUsd": 25,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.031,
+    "fundingPctPerHour": 0.000625,
+    "targetNetPct": 20,
+    "maxHoldHours": null,
+    "score": 59.3,
+    "entry": {
+     "coin": "xyz:KIOXIA",
+     "markPx": 58.051,
+     "dayVolumeUsd": 10462055,
+     "oiUsd": 6027825,
+     "spreadPct": 0.062,
+     "fundingPctPerHour": 0.0006,
+     "mmrPct": 5,
+     "side": "long",
+     "chg15": 1.3,
+     "chg60": 2.15,
+     "chg4h": 1.6,
+     "surge": 2.27,
+     "typical2hPct": 2.13,
+     "targetMovePct": 2.06,
+     "worstAdverse2hPct": 3.1,
+     "liqDistPct": 5.26,
+     "oiChgPct": null,
+     "score": 59.3,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": []
   },
   {
