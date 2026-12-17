@@ -2161,8 +2161,43 @@
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
    "status": "active",
-   "cash": 16.5324,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "xyz:SKHY",
+    "side": "short",
+    "decidedAt": "2026-12-17T13:45:29.849Z",
+    "markPxAtDecision": 129.74,
+    "marginUsd": 16.5324,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0077,
+    "fundingPctPerHour": -0.00118873,
+    "targetNetPct": 13.93,
+    "maxHoldHours": null,
+    "score": 61.5,
+    "entry": {
+     "coin": "xyz:SKHY",
+     "markPx": 129.74,
+     "dayVolumeUsd": 60344028,
+     "oiUsd": 68853973,
+     "spreadPct": 0.015,
+     "fundingPctPerHour": -0.0012,
+     "mmrPct": 5,
+     "side": "short",
+     "chg15": -0.73,
+     "chg60": -1.46,
+     "chg4h": -0.4,
+     "surge": 4.58,
+     "typical2hPct": 1.6,
+     "targetMovePct": 1.45,
+     "worstAdverse2hPct": 3.23,
+     "liqDistPct": 4.76,
+     "oiChgPct": null,
+     "score": 61.5,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
@@ -2548,10 +2583,10 @@
      "reason": null
     },
     "state": {
-     "worstNetPct": -7.750430957690326,
+     "worstNetPct": -11.549488434620043,
      "peakNetPct": 3.145125393831114,
-     "lastPx": 42.847,
-     "lastAt": 1797514200000,
+     "lastPx": 42.675,
+     "lastAt": 1797515100000,
      "fundingUsd": 0.005120803089705335,
      "fundedThrough": 1797512400000
     },
@@ -2563,12 +2598,12 @@
     "liqPx": 40.77852889263158,
     "stopPx": 41.00507627536842,
     "targetPx": 43.67112568833725,
-    "checkedThrough": 1797514140000,
+    "checkedThrough": 1797515040000,
     "mark": {
-     "at": "2026-12-17T13:30:00.000Z",
-     "px": 42.847,
-     "netPct": -5.6,
-     "proceeds": 13.01
+     "at": "2026-12-17T13:45:00.000Z",
+     "px": 42.675,
+     "netPct": -9.6,
+     "proceeds": 12.46
     }
    },
    "trades": [
