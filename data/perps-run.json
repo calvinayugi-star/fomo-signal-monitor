@@ -930,8 +930,8 @@
     "state": {
      "worstNetPct": -42.405164728180935,
      "peakNetPct": -0.7240855136107804,
-     "lastPx": 0.80083,
-     "lastAt": 1797531300000,
+     "lastPx": 0.80572,
+     "lastAt": 1797532200000,
      "fundingUsd": 0.002323748069808628,
      "fundedThrough": 1797530400000
     },
@@ -942,13 +942,13 @@
     },
     "liqPx": 0.784491408151579,
     "stopPx": 0.7888496937524212,
-    "targetPx": 0.8451656480842847,
-    "checkedThrough": 1797531240000,
+    "targetPx": 0.8451757087183799,
+    "checkedThrough": 1797532140000,
     "mark": {
-     "at": "2026-12-17T18:15:00.000Z",
-     "px": 0.80083,
-     "netPct": -34.25,
-     "proceeds": 3.12
+     "at": "2026-12-17T18:30:00.000Z",
+     "px": 0.80572,
+     "netPct": -28.35,
+     "proceeds": 3.4
     }
    },
    "trades": [
@@ -2280,10 +2280,10 @@
      "reason": null
     },
     "state": {
-     "worstNetPct": -43.654654249196,
+     "worstNetPct": -43.73171864421894,
      "peakNetPct": 1.1036980834930967,
-     "lastPx": 135.2,
-     "lastAt": 1797531300000,
+     "lastPx": 135.29,
+     "lastAt": 1797532200000,
      "fundingUsd": 0.010085296246622449,
      "fundedThrough": 1797530400000
     },
@@ -2294,13 +2294,13 @@
     },
     "liqPx": 136.00190799904763,
     "stopPx": 135.38371750814287,
-    "targetPx": 127.9276909677316,
-    "checkedThrough": 1797531240000,
+    "targetPx": 127.92608309496853,
+    "checkedThrough": 1797532140000,
     "mark": {
-     "at": "2026-12-17T18:15:00.000Z",
-     "px": 135.2,
-     "netPct": -42.5,
-     "proceeds": 9.51
+     "at": "2026-12-17T18:30:00.000Z",
+     "px": 135.29,
+     "netPct": -43.2,
+     "proceeds": 9.39
     }
    },
    "trades": [
@@ -2607,8 +2607,43 @@
    "leverage": 10,
    "startedAt": "2026-12-07T18:45:21.277Z",
    "status": "active",
-   "cash": 30,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "xyz:SOXL",
+    "side": "long",
+    "decidedAt": "2026-12-17T18:30:26.385Z",
+    "markPxAtDecision": 44.358,
+    "marginUsd": 30,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0029,
+    "fundingPctPerHour": 0.000625,
+    "targetNetPct": 20,
+    "maxHoldHours": null,
+    "score": 60.4,
+    "entry": {
+     "coin": "xyz:SOXL",
+     "markPx": 44.358,
+     "dayVolumeUsd": 262521853,
+     "oiUsd": 50708846,
+     "spreadPct": 0.006,
+     "fundingPctPerHour": 0.0006,
+     "mmrPct": 5,
+     "side": "long",
+     "chg15": 0.76,
+     "chg60": 2.13,
+     "chg4h": 11,
+     "surge": 2.27,
+     "typical2hPct": 3.34,
+     "targetMovePct": 2.06,
+     "worstAdverse2hPct": 3.25,
+     "liqDistPct": 5.26,
+     "oiChgPct": null,
+     "score": 60.4,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
