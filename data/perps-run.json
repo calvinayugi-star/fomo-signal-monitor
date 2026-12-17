@@ -51,12 +51,12 @@
      "reason": null
     },
     "state": {
-     "worstNetPct": -18.532969338197514,
+     "worstNetPct": -23.088895780038055,
      "peakNetPct": 1.0591528304919455,
-     "lastPx": 40.434,
-     "lastAt": 1797505200000,
-     "fundingUsd": -0.036660780817630814,
-     "fundedThrough": 1797501600000
+     "lastPx": 40.609,
+     "lastAt": 1797506100000,
+     "fundingUsd": -0.044047875516660784,
+     "fundedThrough": 1797505200000
     },
     "fill": {
      "at": "2026-12-17T05:17:00.000Z",
@@ -66,12 +66,12 @@
     "liqPx": 41.75290638828572,
     "stopPx": 41.56312045015715,
     "targetPx": 39.278547048981984,
-    "checkedThrough": 1797505140000,
+    "checkedThrough": 1797506040000,
     "mark": {
-     "at": "2026-12-17T11:00:00.000Z",
-     "px": 40.434,
-     "netPct": -15.42,
-     "proceeds": 49.29
+     "at": "2026-12-17T11:15:00.000Z",
+     "px": 40.609,
+     "netPct": -19.8,
+     "proceeds": 46.73
     }
    },
    "trades": [
@@ -936,10 +936,10 @@
     "state": {
      "worstNetPct": -26.90004337397221,
      "peakNetPct": 19.173384432270772,
-     "lastPx": 0.003751,
-     "lastAt": 1797505200000,
-     "fundingUsd": 0.0034547007349557154,
-     "fundedThrough": 1797501600000
+     "lastPx": 0.003764,
+     "lastAt": 1797506100000,
+     "fundingUsd": 0.003944960143516128,
+     "fundedThrough": 1797505200000
     },
     "fill": {
      "at": "2026-12-17T03:47:00.000Z",
@@ -949,12 +949,12 @@
     "liqPx": 0.003581046830842105,
     "stopPx": 0.0036009415354578945,
     "targetPx": 0.0038582037073407504,
-    "checkedThrough": 1797505140000,
+    "checkedThrough": 1797506040000,
     "mark": {
-     "at": "2026-12-17T11:00:00.000Z",
-     "px": 0.003751,
-     "netPct": -8.92,
-     "proceeds": 3.6
+     "at": "2026-12-17T11:15:00.000Z",
+     "px": 0.003764,
+     "netPct": -5.49,
+     "proceeds": 3.74
     }
    },
    "trades": [
@@ -2576,8 +2576,43 @@
    "leverage": 10,
    "startedAt": "2026-12-07T19:00:27.768Z",
    "status": "active",
-   "cash": 13.7802,
-   "position": null,
+   "cash": 0,
+   "position": {
+    "coin": "xyz:CRCL",
+    "side": "long",
+    "decidedAt": "2026-12-17T11:15:19.927Z",
+    "markPxAtDecision": 43.074,
+    "marginUsd": 13.7802,
+    "leverage": 10,
+    "mmrPct": 5,
+    "slipPct": 0.0093,
+    "fundingPctPerHour": 0.0018629200000000001,
+    "targetNetPct": 13.93,
+    "maxHoldHours": null,
+    "score": 54.1,
+    "entry": {
+     "coin": "xyz:CRCL",
+     "markPx": 43.074,
+     "dayVolumeUsd": 21169552,
+     "oiUsd": 53635471,
+     "spreadPct": 0.019,
+     "fundingPctPerHour": 0.0019,
+     "mmrPct": 5,
+     "side": "long",
+     "chg15": 0.55,
+     "chg60": 1.06,
+     "chg4h": 1.72,
+     "surge": 3.11,
+     "typical2hPct": 1.49,
+     "targetMovePct": 1.45,
+     "worstAdverse2hPct": 3.36,
+     "liqDistPct": 5.26,
+     "oiChgPct": null,
+     "score": 54.1,
+     "reason": null
+    },
+    "state": {}
+   },
    "trades": [
     {
      "n": 1,
