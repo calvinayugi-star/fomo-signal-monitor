@@ -1,13 +1,13 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Fri, Dec 18, 15:15 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Fri, Dec 18, 15:45 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid crypto perp (since 2026-12-07 the AI Conservative Perps, AI Aggressive Perps, Frontier Conservative Perps, Frontier Aggressive Perps runs screen their own lists of stock and commodity perps instead, same seeds and rules); open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
 **Conservative Perps:** $110 seed, +13.93% net per day (no new trades after its first target sale of the day until midnight ET), no time limit, trades only in the direction of the last 4h, needs a 1.45% price move. **Aggressive Perps:** $25 seed, +20% net per trade (searching again right after each sale), no time limit, needs a 2.06% price move. **AI Conservative Perps:** AI stocks only, $110 seed, +13.93% net per day (no new trades after its first target sale of the day until midnight ET), no time limit, trades only in the direction of the last 4h, needs a 1.45% price move. **AI Aggressive Perps:** AI stocks only, $25 seed, +20% net per trade (searching again right after each sale), no time limit, needs a 2.06% price move. **Frontier Conservative Perps:** frontier markets only, $110 seed, +13.93% net per day (no new trades after its first target sale of the day until midnight ET), no time limit, trades only in the direction of the last 4h, needs a 1.45% price move. **Frontier Aggressive Perps:** frontier markets only, $25 seed, +20% net per trade (searching again right after each sale), no time limit, needs a 2.06% price move.
 At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed. The runs never hold the same coin; no coin twice within 24h.
 
-## Conservative Perps: perps-conservative-2026-11-16 (ACTIVE)
+## Conservative Perps: perps-conservative-2026-11-16 (ENDED)
 
 | | |
 |---|---|
@@ -47,17 +47,17 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 | 2 | Nov 17, 00:32 | WLD | long | +13.93% target | 6.86h | -17.3% | $0.75 | +13.9% ($17.46) | $142.78 |
 | 1 | Nov 16, 22:17 | AAVE | long | +13.93% target | 0.16h | -1.2% | $0.66 | +13.9% ($15.32) | $125.32 |
 
-## Aggressive Perps: perps-aggressive-2026-11-16 (ACTIVE)
+## Aggressive Perps: perps-aggressive-2026-11-16 (ENDED)
 
 | | |
 |---|---|
-| Start → now | $25 → **$2.51** (-90.0%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$2.76** (-89.0%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
-| Trades | 52: 40 at target, 0 at the time limit, 12 stopped, 0 liquidated |
-| Open | **LONG WLD** 10x, margin $2.39, entry $0.2307, target $0.2355, liquidation $0.2186, now +5.0%, held 1.5h |
+| Trades | 53: 40 at target, 0 at the time limit, 12 stopped, 0 liquidated |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
+| 53 | Dec 18, 13:47 | WLD | long | stopped by the user (sold at market) | h | n/a | n/a | +15.5% ($0.37) | $2.76 |
 | 52 | Dec 17, 09:17 | TRUMP | long | stop-loss before liquidation | 9.19h | -48.4% | $0.04 | -49.7% (-$2.36) | $2.39 |
 | 51 | Dec 16, 22:47 | kPEPE | long | +20% target | 8.09h | -26.9% | $0.02 | +20.0% ($0.79) | $4.75 |
 | 50 | Dec 16, 19:47 | HYPE | long | +20% target | 1.19h | -2.9% | $0.02 | +20.0% ($0.66) | $3.95 |
@@ -111,7 +111,7 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 | 2 | Nov 19, 20:47 | PUMP | short | +20% target | 0.57h | -4.6% | $0.08 | +20.0% ($2.74) | $16.46 |
 | 1 | Nov 18, 10:47 | ENA | short | stop-loss before liquidation | 12.29h | -43.6% | $0.23 | -45.1% (-$11.29) | $13.71 |
 
-## AI Conservative Perps: perps-ai-conservative-2026-12-07 (ACTIVE)
+## AI Conservative Perps: perps-ai-conservative-2026-12-07 (ENDED)
 
 | | |
 |---|---|
@@ -134,7 +134,7 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 | 2 | Dec 8, 01:17 | xyz:CXMT | long | +13.93% target | 23.29h | -21.5% | $0.36 | +13.9% ($8.44) | $69.00 |
 | 1 | Dec 7, 19:02 | xyz:MU | short | stop-loss before liquidation | 5.22h | -43.7% | $1.01 | -45.0% (-$49.44) | $60.56 |
 
-## AI Aggressive Perps: perps-ai-aggressive-2026-12-07 (ACTIVE)
+## AI Aggressive Perps: perps-ai-aggressive-2026-12-07 (ENDED)
 
 | | |
 |---|---|
@@ -147,18 +147,18 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 | 2 | Dec 17, 13:32 | xyz:SOXL | long | +20% target | 2.39h | -13.6% | $0.18 | +20.0% ($6.00) | $36.00 |
 | 1 | Dec 16, 20:02 | xyz:KIOXIA | long | +20% target | 1.34h | -8.7% | $0.15 | +20.0% ($5.00) | $30.00 |
 
-## Frontier Conservative Perps: perps-frontier-conservative-2026-12-07 (ACTIVE)
+## Frontier Conservative Perps: perps-frontier-conservative-2026-12-07 (ENDED)
 
 | | |
 |---|---|
-| Start → now | $110 → **$16.02** (-85.4%) since Mon, Dec 7, 14:00 EST |
+| Start → now | $110 → **$16.27** (-85.2%) since Mon, Dec 7, 14:00 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5110.00 |
-| Trades | 8: 4 at target, 0 at the time limit, 4 stopped, 0 liquidated |
+| Trades | 9: 4 at target, 0 at the time limit, 4 stopped, 0 liquidated |
 | Days the daily goal was met | 4 of 12 |
-| Open | **LONG xyz:CRCL** 10x, margin $15.70, entry $45.3365, target $45.9965, liquidation $42.9504, now +2.0%, held 4.7h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
+| 9 | Dec 18, 10:32 | xyz:CRCL | long | stopped by the user (sold at market) | h | n/a | n/a | +3.6% ($0.57) | $16.27 |
 | 8 | Dec 17, 06:17 | xyz:CRCL | long | +13.93% target | 3.74h | -20.6% | $0.08 | +13.9% ($1.92) | $15.70 |
 | 7 | Dec 16, 02:02 | xyz:MSTR | short | +13.93% target | 7.53h | -12.5% | $0.07 | +13.9% ($1.68) | $13.78 |
 | 6 | Dec 15, 09:47 | xyz:COIN | short | +13.93% target | 0.39h | -9.2% | $0.06 | +13.9% ($1.48) | $12.10 |
@@ -168,7 +168,7 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 | 2 | Dec 9, 16:02 | xyz:HOOD | long | stop-loss before liquidation | 18.39h | -48.4% | $0.53 | -49.7% (-$30.16) | $30.58 |
 | 1 | Dec 8, 11:02 | xyz:CRCL | short | stop-loss before liquidation | 18.34h | -43.7% | $1.01 | -44.8% (-$49.25) | $60.75 |
 
-## Frontier Aggressive Perps: perps-frontier-aggressive-2026-12-07 (ACTIVE)
+## Frontier Aggressive Perps: perps-frontier-aggressive-2026-12-07 (ENDED)
 
 | | |
 |---|---|
