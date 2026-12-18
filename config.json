@@ -5,7 +5,8 @@
   "_perps": "Perps Compounders (since 2026-11-17, user's spec): paper trading on Hyperliquid's public data, 10x isolated, 100% of the bankroll as margin, longs and shorts, no stop-loss, 2h time limit. Conservative $110 +13.93%/day, Aggressive $25 +20%/trade, $5,000 cash-out then a new cycle from the seed. Fees: Hyperliquid base tier (taker 0.045%, maker 0.015%).",
   "_perpsVariants": "Since 2026-11-17 (user choice after the 16-day backtest): Conservative stops for the day after its first target sale (dayStop firstTarget, even if earlier trades that day lost). A variant's maxHoldHours would override perps.maxHoldHours (Aggressive had 4h until the time limit was removed later that day). A variant's `entry` overrides perps.entry: Conservative also requires the last 4h to move the same way as the trade (user choice, same day; best single change in the backtest).",
   "perps": {
-    "enabled": true,
+    "_enabled": "false since 2026-12-18: all six runs ended at the user's request (perps.stop); with monitor and compounder also off, the scheduled job exits before any API call.",
+    "enabled": false,
     "venue": "hyperliquid",
     "leverage": 10,
     "fees": { "takerPct": 0.045, "makerPct": 0.015 },
