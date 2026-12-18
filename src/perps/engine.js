@@ -314,9 +314,15 @@ export async function runPerps({ cfg, dryRun, dataDir, cacheDir, reportPath, log
   if (!dryRun) {
     fs.writeFileSync(ledgerFile, JSON.stringify(ledger, null, 1) + '\n');
     fs.appendFileSync(path.join(dataDir, `perps-log-${now.toISOString().slice(0, 7)}.jsonl`), JSON.stringify(entry) + '\n');
-    fs.writeFileSync(reportPath, perpsMarkdown(ledger, cfg, now, time));
     fs.mkdirSync(path.dirname(oiFile), { recursive: true });
     fs.writeFileSync(oiFile, JSON.stringify(oiLog));
+    // The status page last: if it ever fails, the records above are saved and the daily summary still goes out (2026-12-18,
+    // after a config note broke it for 11 days and took the open-interest readings and the summary lines down with it).
+    try {
+      fs.writeFileSync(reportPath, perpsMarkdown(ledger, cfg, now, time));
+    } catch (err) {
+      log.errors.push(`perps status page: ${err.message}`);
+    }
   }
   const shown = ledger.runs.filter((r) => r.status === 'active' || now - Date.parse(r.endedAt ?? 0) < 24 * HOUR);
   return shown.map((r) => dailyLine(r, now)).join('\n');
