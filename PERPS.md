@@ -1,6 +1,6 @@
 # Perps Compounders: Results (PAPER MODE)
 
-Updated Fri, Dec 18, 15:12 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
+Updated Fri, Dec 18, 15:15 EST. Paper trades on Hyperliquid's live market data: no account, no real orders.
 
 **Rules (since 2026-11-17):** every 15 min, screen every Hyperliquid crypto perp (since 2026-12-07 the AI Conservative Perps, AI Aggressive Perps, Frontier Conservative Perps, Frontier Aggressive Perps runs screen their own lists of stock and commodity perps instead, same seeds and rules); open the best setup, **long or short, 10x isolated with 100% of the bankroll as margin**.
 Close at the run's net target (a resting limit order, maker fee); no time limit since 2026-11-17 (trades get time to breathe). **Stop-loss at 90% of the way to liquidation** (since 2026-11-17; liquidation is about 5–9% against the position depending on the coin), a market order that keeps the margin a liquidation would take.
@@ -51,10 +51,10 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $25 → **$2.67** (-89.3%) since Mon, Nov 16, 21:15 EST |
+| Start → now | $25 → **$2.51** (-90.0%) since Mon, Nov 16, 21:15 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5025.00 |
 | Trades | 52: 40 at target, 0 at the time limit, 12 stopped, 0 liquidated |
-| Open | **LONG WLD** 10x, margin $2.39, entry $0.2307, target $0.2355, liquidation $0.2186, now +12.0%, held 1.4h |
+| Open | **LONG WLD** 10x, margin $2.39, entry $0.2307, target $0.2355, liquidation $0.2186, now +5.0%, held 1.5h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
@@ -151,11 +151,11 @@ At $5000.00 + the seed a run cashes out $5000.00+ and starts again from the seed
 
 | | |
 |---|---|
-| Start → now | $110 → **$15.97** (-85.5%) since Mon, Dec 7, 14:00 EST |
+| Start → now | $110 → **$16.02** (-85.4%) since Mon, Dec 7, 14:00 EST |
 | Cycle | 1, $0.00 cashed out in earlier cycles; goal $5110.00 |
 | Trades | 8: 4 at target, 0 at the time limit, 4 stopped, 0 liquidated |
 | Days the daily goal was met | 4 of 12 |
-| Open | **LONG xyz:CRCL** 10x, margin $15.70, entry $45.3365, target $45.9965, liquidation $42.9504, now +1.7%, held 4.7h |
+| Open | **LONG xyz:CRCL** 10x, margin $15.70, entry $45.3365, target $45.9965, liquidation $42.9504, now +2.0%, held 4.7h |
 
 | # | Filled | Coin | Side | Exit | Held | Worst | Fees | Net | Bankroll after |
 |---|---|---|---|---|---|---|---|---|---|
