@@ -30,7 +30,7 @@
         "dex": "xyz",
         "label": "AI stock",
         "coins": ["NVDA", "AMD", "AVGO", "TSM", "ARM", "MRVL", "INTC", "QCOM", "ASML", "AMAT", "LRCX", "SMCI", "DELL", "MU", "SKHX", "SMSN", "SNDK", "WDC", "KIOXIA", "CXMT", "LITE", "AAOI", "CRWV", "NBIS", "IREN", "MSFT", "GOOGL", "META", "AMZN", "ORCL", "PLTR", "NOW", "SNOW", "MINIMAX", "ZHIPU", "CAMBRICON", "ANT", "SKHY", "DRAM", "SOXL", "SOXS"]
-      },
+      },
       "frontier": {
         "dex": "xyz",
         "label": "frontier market",
@@ -38,6 +38,8 @@
       }
     },
     "restart": [],
+    "_stop": "Since 2026-12-18 (user request: 'stop all six now', after all six runs fell below their seeds, 59% at target since 12-07 vs the 84-93% needed): every active run ends at the next run, an open position is settled up to then and sold at market; no new runs start. Remove `stop` to start fresh runs from the seeds again.",
+    "stop": { "at": "2026-12-18", "note": "stopped at the user's request on 2026-12-18: all six runs below their seeds (59% at target since 2026-12-07, 84-93% needed to break even)" },
     "_stopLoss": "Since 2026-11-17 (user request): a stop-loss market order at this fraction of the way to the liquidation price, paying the taker fee, half the spread and extraSlipPct; keeps the maintenance margin a liquidation would take (about half the bankroll on coins capped at 10x).",
     "stopLoss": { "beforeLiquidationFraction": 0.9, "extraSlipPct": 0.1 },
     "entry": {

@@ -160,6 +160,45 @@ export async function runPerps({ cfg, dryRun, dataDir, cacheDir, reportPath, log
     await send(`${PAPER}\n⏹ <b>${tag(old)} ENDED</b> (restart). Final bankroll ${usd(old.cash)} from $${old.seedUsd}.`);
   }
 
+  // Stop (config perps.stop, since 2026-12-18 at the user's request): every active run ends. An open position is first settled
+  // minute by minute up to now (target or stop), and if still open it is sold at market at its last mark (taker fee and half the
+  // spread included). No new runs start and no markets are screened while perps.stop is set.
+  if (k.stop) {
+    for (const run of ledger.runs.filter((r) => r.status === 'active')) {
+      const v = k.variants.find((x) => x.id === run.variant);
+      if (run.position) {
+        try {
+          const res = await settle(run.position, k, now, holdOf(k, v));
+          if (res) await send(closeMessage(run, recordClose(run, res, k)));
+        } catch (err) {
+          entry.errors.push(`${run.variant} settle before stop: ${err.message}`);
+        }
+      }
+      if (run.position) {
+        const pos = run.position, m = pos.mark;
+        const t = { n: run.trades.length + 1, coin: pos.coin, side: pos.side, decidedAt: pos.decidedAt, fillAt: pos.fill?.at, exitAt: m?.at ?? now.toISOString(), reason: 'stopped by the user (sold at market)', netPct: m?.netPct ?? 0, netUsd: m ? round(m.proceeds - pos.marginUsd) : 0, targetHit: false, newBankroll: round(run.cash + (m?.proceeds ?? pos.marginUsd)) };
+        run.trades.push(t);
+        run.cash = t.newBankroll;
+        run.position = null;
+        await send(`${PAPER}\n⏹ <b>${tag(run)}: SOLD ${pos.side.toUpperCase()} ${pos.coin} at market</b> (all runs stopped): ${m ? `${m.netPct >= 0 ? '+' : ''}${m.netPct}%` : 'not filled'}, bankroll ${usd(run.cash)}.`);
+      }
+      Object.assign(run, { status: 'ended', endedAt: now.toISOString(), finalBankroll: round(run.cash), note: k.stop.note });
+      await send(`${PAPER}\n⏹ <b>${tag(run)} ENDED</b> (all runs stopped at your request). Final bankroll ${usd(run.cash)} from $${run.seedUsd}, ${run.trades.filter((x) => !x.noFill).length} trades.`);
+    }
+    log.perps = {};
+    log.errors.push(...entry.errors.map((x) => `perps ${x}`));
+    if (!dryRun) {
+      fs.writeFileSync(ledgerFile, JSON.stringify(ledger, null, 1) + '\n');
+      fs.appendFileSync(path.join(dataDir, `perps-log-${now.toISOString().slice(0, 7)}.jsonl`), JSON.stringify({ ...entry, stopped: true }) + '\n');
+      try {
+        fs.writeFileSync(reportPath, perpsMarkdown(ledger, cfg, now, time));
+      } catch (err) {
+        log.errors.push(`perps status page: ${err.message}`);
+      }
+    }
+    return ledger.runs.filter((r) => now - Date.parse(r.endedAt ?? 0) < 24 * HOUR).map((r) => dailyLine(r, now)).join('\n');
+  }
+
   // 2. One active run per variant; a run that reached its goal is followed by a new cycle from the seed.
   const current = () => ledger.runs.filter((r) => !restartOf(r));
   const runs = [];
