@@ -1,11 +1,13 @@
 name: FOMO Signal Monitor
 
 on:
-  schedule:
-    # The main trigger is cron-job.org every 15 min (workflow_dispatch). GitHub's own schedule is a backup:
-    # it skips many runs, and the guard below skips it when the monitor ran in the last 12 minutes.
-    - cron: '7,22,37,52 * * * *'
-  workflow_dispatch: # "Run workflow" button for manual runs (always runs)
+  # PAUSED since 2026-12-18 (user request, after all six perps runs were stopped). To resume: restore this schedule and delete
+  # the `if: false` line under jobs.run.
+  # schedule:
+  #   # The main trigger is cron-job.org every 15 min (workflow_dispatch). GitHub's own schedule is a backup:
+  #   # it skips many runs, and the guard below skips it when the monitor ran in the last 12 minutes.
+  #   - cron: '7,22,37,52 * * * *'
+  workflow_dispatch: # cron-job.org's calls and the "Run workflow" button; kept so those calls don't fail while paused
 
 permissions:
   contents: write # needed to save the records back to the repo
@@ -16,6 +18,7 @@ concurrency:
 
 jobs:
   run:
+    if: false # PAUSED 2026-12-18: every run is skipped at once, before a machine starts (delete this line to resume)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
